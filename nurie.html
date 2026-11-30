@@ -1336,7 +1336,7 @@ searchInput.addEventListener("input", applyFilter);
 loadMoreBtn.addEventListener("click", renderMore);
 
 // ===== データ読み込み =====
-fetch("nurie_data.json")
+fetch("nurie_data.json?t=" + Date.now(), { cache: "no-store" })
   .then(r => r.json())
   .then(data => {
     // YouTube・水族館コラボのぬりえはコラボ限定なのでこのページには出さない
