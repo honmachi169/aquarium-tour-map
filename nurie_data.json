@@ -1,8 +1,8 @@
 {
- "count": 189,
- "nextLive": "eKi1AT5R_Uo",
- "nextLiveDate": "2026-11-30T11:00:00+00:00",
- "nextLiveTitle": "おさかなアドベントカレンダー",
+ "count": 190,
+ "nextLive": "Ah1NxuNt7T4",
+ "nextLiveDate": "2026-12-05T00:00:00+00:00",
+ "nextLiveTitle": "北極と南極",
  "items": [
   {
    "id": "1Dh-G_ljwbm2VgxW_WE8SSm8ekm3azKAr",
@@ -1893,6 +1893,16 @@
    "thumb": "https://drive.google.com/thumbnail?id=1roZzsKZbhrYVBxrO4bhLebzakvzf7ubz&sz=w800",
    "dl": "https://drive.google.com/uc?export=download&id=1roZzsKZbhrYVBxrO4bhLebzakvzf7ubz",
    "video": ""
+  },
+  {
+   "id": "1qbR3-LvyuLWMakmFLJyrx87MICbObBwB",
+   "title": "2026 アドベントカレンダー",
+   "date": "",
+   "iso": "",
+   "cat": "weekly",
+   "thumb": "https://drive.google.com/thumbnail?id=1qbR3-LvyuLWMakmFLJyrx87MICbObBwB&sz=w800",
+   "dl": "https://drive.google.com/uc?export=download&id=1qbR3-LvyuLWMakmFLJyrx87MICbObBwB",
+   "video": "eKi1AT5R_Uo"
   }
  ]
 }
