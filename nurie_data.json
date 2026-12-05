@@ -1,9 +1,19 @@
 {
- "count": 190,
- "nextLive": "Ah1NxuNt7T4",
- "nextLiveDate": "2026-12-05T00:00:00+00:00",
- "nextLiveTitle": "北極と南極",
+ "count": 191,
+ "nextLive": "PcxuZOhEaLo",
+ "nextLiveDate": "2026-12-13T00:00:00+00:00",
+ "nextLiveTitle": "お鍋のさかな",
  "items": [
+  {
+   "id": "1ZquSA3GmE8K0B4jsfNQn8wAz-s7Gbc_m",
+   "title": "極地のいきもの",
+   "date": "2026.12.5",
+   "iso": "2026-12-05",
+   "cat": "weekly",
+   "thumb": "https://drive.google.com/thumbnail?id=1ZquSA3GmE8K0B4jsfNQn8wAz-s7Gbc_m&sz=w800",
+   "dl": "https://drive.google.com/uc?export=download&id=1ZquSA3GmE8K0B4jsfNQn8wAz-s7Gbc_m",
+   "video": "Ah1NxuNt7T4"
+  },
   {
    "id": "1qbR3-LvyuLWMakmFLJyrx87MICbObBwB",
    "title": "アドベントカレンダー",
