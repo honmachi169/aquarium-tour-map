@@ -6,7 +6,7 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-J4C3DJNZQN"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-J4C3DJNZQN");</script>
 <title>おさかなWINTERスクール2026｜さかなのおにいさん かわちゃん</title>
-<meta name="description" content="さかなのおにいさんかわちゃんと、冬休みにおうちでおさかなをさばこう。オンライン全4回（12/15〜1/9）。オリジナル子ども包丁と、千里水産の鮮魚ボックスつきプランあり。申込締切12/8（火）。">
+<meta name="description" content="さかなのおにいさんかわちゃんと、冬休みにおうちでおさかなをさばこう。オンライン全4回（12/15〜1/9）。オリジナル子ども包丁と、千里水産の鮮魚ボックスつきプランあり。申込締切は包丁・鮮魚ボックスつき12/8（火）、参加のみ12/12（土）。">
 <meta name="robots" content="noindex,follow">
 <link rel="canonical" href="https://aquarium.yasasea.com/winter.html">
 <link rel="icon" href="assets/favicon.ico">
@@ -220,6 +220,30 @@ a{color:inherit}
 .prize-all{background:var(--sky);border-radius:26px;padding:26px 24px;display:flex;flex-direction:column;justify-content:center}
 .prize-all b{font-family:var(--f-disp);font-weight:400;color:var(--navy);font-size:18px}
 .prize-all p{margin:6px 0 0}
+.gp-ok{margin-top:24px;background:#fff;border:3px dashed var(--navy);border-radius:24px;padding:18px 24px;text-align:center}
+.gp-ok b{font-family:var(--f-disp);font-weight:400;color:var(--navy);font-size:clamp(18px,2.4vw,22px)}
+.gp-ok p{margin:6px 0 0;font-size:15px;line-height:1.8}
+.prz-h{font-family:var(--f-disp);font-weight:400;color:var(--navy);text-align:center;font-size:clamp(20px,2.8vw,28px);margin:34px 0 14px}
+.prizes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.prz{background:#fff;border:3px solid var(--navy);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.prz .pi{aspect-ratio:4/3;background:#fff;overflow:hidden}
+.prz .pi img{width:100%;height:100%;object-fit:cover;display:block}
+.prz .pb{padding:12px 16px 16px}
+.prz .by{display:inline-block;font-size:12px;font-weight:900;color:var(--navy);background:var(--sky);border-radius:999px;padding:2px 10px}
+.prz h4{font-family:var(--f-disp);font-weight:400;color:var(--navy);font-size:19px;line-height:1.4;margin:8px 0 4px}
+.prz p{margin:0;font-size:13.5px;line-height:1.7}
+.prz.wide{grid-column:1/-1;flex-direction:row;background:linear-gradient(135deg,#fff6c4,var(--yellow))}
+.prz.wide .pi{flex:0 0 38%;aspect-ratio:auto;max-height:340px}
+.prz.wide .pi img{object-fit:contain;background:#eaf3ff}
+.prz.wide .pb{align-self:center;padding:20px 26px}
+.prz.wide h4{font-size:clamp(20px,2.6vw,26px)}
+.prz.wide p{font-size:15px}
+.prz-note{text-align:right;margin:6px 0 0}
+.prize-all.solo{margin-top:18px;text-align:center}
+.plan.closed{opacity:.55}
+.plan.closed .buy{background:#999;pointer-events:none}
+@media (max-width:900px){.prizes{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:600px){.prz.wide{flex-direction:column}.prz.wide .pi{flex:none;max-height:none;aspect-ratio:4/3}.prz h4{font-size:16px}.prz .pb{padding:10px 12px 12px}.prz p{font-size:12.5px}.gp-ok{padding:14px 16px}.gp-ok p{font-size:13.5px}}
 .gp-last{text-align:center;margin:22px 0 0;font-size:16px}
 .gp-last b{font-family:var(--f-num);font-weight:400;color:var(--coral);font-size:24px}
 
@@ -306,6 +330,7 @@ a{color:inherit}
 .catch{font-family:var(--f-disp);color:var(--navy);font-size:17px;line-height:1.5}
 .sp p,.sp-main p{margin:0;font-size:15px;line-height:1.85}
 .sp .give{margin-top:auto;padding-top:10px;font-size:14px;font-weight:900;color:var(--navy);border-top:2px dashed var(--line)}
+.sp-main .give{margin-top:12px;display:block;padding-top:10px;font-size:14px;font-weight:900;color:var(--navy);border-top:2px dashed var(--line)}
 .sp-extra{margin-top:30px;display:flex;flex-wrap:wrap;gap:16px;justify-content:center;align-items:center;color:#e3ebff;font-size:14.5px;text-align:center}
 .sp-extra .pill{background:rgba(255,255,255,.12);border-radius:999px;padding:8px 18px;display:inline-flex;align-items:center;gap:10px}
 .sp-extra img{width:52px;height:52px;border-radius:12px;background:#fff;padding:3px}
@@ -655,7 +680,7 @@ section.band[id]{scroll-margin-top:12px}
         <div class="hero-cta">
           <a class="cta y" href="https://sakana0213.stores.jp" target="_blank" rel="noopener">STORESで申し込む
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-          <div class="count" data-count>締切 12/8（火）まで あと<b>--</b>日</div>
+          <div class="count" data-count>包丁・ボックスつきは 12/8（火）まで あと<b>--</b>日</div>
         </div>
       </div>
     </div>
@@ -755,10 +780,11 @@ section.band[id]{scroll-margin-top:12px}
     </div>
     <ol class="tl">
       <li class="rv past"><span class="d">11/6<small>金</small></span><span class="dot"></span><div class="t"><span class="k">STORESで</span><h3>申込スタート</h3></div></li>
-      <li class="rv"><span class="d">12/8<small>火</small></span><span class="dot"></span><div class="t"><span class="k">全プラン</span><h3>申込締切</h3><p>包丁・鮮魚ボックスは数に限りがあります。お早めに！</p></div></li>
+      <li class="rv"><span class="d">12/8<small>火</small></span><span class="dot"></span><div class="t"><span class="k">包丁・鮮魚ボックスつき（B〜D）</span><h3>申込締切</h3><p>包丁・鮮魚ボックスは数に限りがあります。お早めに！</p></div></li>
+      <li class="rv"><span class="d">12/12<small>土</small></span><span class="dot"></span><div class="t"><span class="k">参加のみ（A）</span><h3>申込締切</h3></div></li>
       <li class="rv main"><span class="d">12/15<small>火 19:00</small></span><span class="dot"></span><div class="t"><div><span class="k">第1回</span><h3>入門！レンチンフィッシュ</h3><p class="one">火も包丁も使わない！レンジでチンするだけのおさかな料理を、かわちゃんと作ろう。見るだけでもOK</p></div><img src="assets/winter/f_saba.png" alt="" aria-hidden="true"></div></li>
-      <li class="rv main"><span class="d">12/20<small>日 14:00</small></span><span class="dot"></span><div class="t"><div><span class="k">第2回</span><h3>本番！プロの料理人のさばき方講座</h3><p class="one">スーパーで買ったアジや好きな魚を、ハヤタケ先生といっしょにおうちのキッチンでさばこう</p></div><img src="assets/winter/f_aji.png" alt="" aria-hidden="true"></div></li>
-      <li class="rv main"><span class="d">12/22<small>火 19:00</small></span><span class="dot"></span><div class="t"><div><span class="k">第3回</span><h3>挑戦！珍しいさかなをさばいてみよう！</h3><p class="one">鮮魚ボックスに入っている珍しい魚や未利用魚にチャレンジ。キッチンスタジオから、さばき方と食べ方をお届け</p></div><img src="assets/winter/f_kasago.png" alt="" aria-hidden="true"></div></li>
+      <li class="rv main"><span class="d">12/20<small>日 14:00</small></span><span class="dot"></span><div class="t"><div><span class="k">第2回</span><h3>本番！プロの料理人のさばき方講座</h3><p class="one">届いた鮮魚ボックスの魚や、スーパーで買ったアジを、ハヤタケ先生といっしょにおうちのキッチンでさばこう</p></div><img src="assets/winter/f_aji.png" alt="" aria-hidden="true"></div></li>
+      <li class="rv main"><span class="d">12/22<small>火 19:00</small></span><span class="dot"></span><div class="t"><div><span class="k">第3回</span><h3>挑戦！珍しいさかなをさばいてみよう！</h3><p class="one">ウツボやメヒカリなど、ふだん出会えない魚のさばき方と食べ方をキッチンスタジオからお届け。おさかな裏技教室や、海のいまのお話も</p></div><img src="assets/winter/f_kasago.png" alt="" aria-hidden="true"></div></li>
       <li class="rv main"><span class="d">1/9<small>2027 土 10:00</small></span><span class="dot"></span><div class="t"><div><span class="k">第4回</span><h3>おさかな料理図鑑グランプリ YouTubeライブ</h3><p class="one">みんなの「おさかな料理図鑑」からグランプリを発表！豪華賞品が当たる</p></div><img src="assets/winter/k_oekaki.png" alt="" aria-hidden="true"></div></li>
     </ol>
     <p class="arc rv">アーカイブはすべて残すので、あとからでも見返せます</p>
@@ -774,25 +800,31 @@ section.band[id]{scroll-margin-top:12px}
       <div class="ht">
         <span class="eyebrow">GRAND PRIX</span>
         <h2 class="h2"><span class="ph">おさかな料理図鑑</span><span class="ph"><span class="mk">グランプリ</span></span></h2>
-        <p class="lead"><span class="ph">講座で作ったおさかな料理を「図鑑」にまとめて応募しよう。</span><span class="ph">グランプリには豪華賞品！</span></p>
+        <p class="lead"><span class="ph">講座で作ったおさかな料理を「図鑑」にまとめて応募しよう。</span><span class="ph">パートナー企業が選ぶ6つの賞に、豪華賞品！</span></p>
       </div>
     </div>
     <ol class="gp-steps">
       <li class="rv"><span class="n">1</span><b>つくる</b><p>講座で習ったおさかな料理を、おうちで作ってみよう</p><img src="assets/winter/f_aji.png" alt="" aria-hidden="true"></li>
       <li class="rv"><span class="n">2</span><b>まとめる</b><p>料理のレシピや、使った魚の特徴などを図鑑のシートに。シートは第3回の講座の中で配ります</p><img src="assets/winter/k_oekaki.png" alt="" aria-hidden="true"></li>
-      <li class="rv"><span class="n">3</span><b>応募する</b><p><span class="ph">フォームから提出。</span><span class="ph">審査員が1作品ずつ</span><span class="ph">見て選びます</span></p><img src="assets/winter/p_toppi.png" alt="" aria-hidden="true"></li>
+      <li class="rv"><span class="n">3</span><b>応募する</b><p><span class="ph">フォームから提出。</span><span class="ph">パートナー企業のみなさんが</span><span class="ph">1作品ずつ見て選びます</span></p><img src="assets/winter/p_toppi.png" alt="" aria-hidden="true"></li>
       <li class="rv big"><span class="n">!</span><b>1/9（土）10時 発表</b><p>YouTubeライブで、グランプリと各賞を発表！</p><img src="assets/winter/k_jump.png" alt="" aria-hidden="true"></li>
     </ol>
-    <div class="prize rv">
-      <div class="prize-main">
-        <span class="badge">豪華賞品</span>
-        <h3><span class="ph">グランプリ・各賞には、</span><span class="ph">パートナー企業からの豪華賞品と賞状をお届け！</span></h3>
-        <p class="note">賞の名前と賞品は、決まりしだいお知らせします</p>
-      </div>
-      <div class="prize-all">
-        <b>図鑑を出した人は全員</b>
-        <p>ニューイヤーカードと、認定オリジナルバッジをプレゼント</p>
-      </div>
+    <div class="gp-ok rv">
+      <b>料理が上手じゃなくても大丈夫！</b>
+      <p><span class="ph">賞は、料理の上手さだけで決まるわけじゃないよ。</span><span class="ph">絵をていねいにかいてくれた・</span><span class="ph">さかなのことをわかりやすく伝えてくれた・</span><span class="ph">アイデアがすごい・</span><span class="ph">思わず笑っちゃうおもしろさ…</span><span class="ph">いろんな見方で選びます。</span><span class="ph">ちっちゃい子は、おうちの人と一緒に作ってもOK！</span></p>
+    </div>
+    <h3 class="prz-h rv">パートナー企業が選ぶ 6つの賞</h3>
+    <div class="prizes">
+      <article class="prz wide rv"><div class="pi"><img src="assets/winter/prize_furuno.jpg" alt="FURUNOのオリジナルグッズ詰め合わせ（トートバッグ・タンブラー・ぬいぐるみなど）" loading="lazy"></div><div class="pb"><span class="by">メインパートナー FURUNO</span><h4>海を未来に賞<br>ノーフィッシュノーライフ賞</h4><p>FURUNOのオリジナルグッズ豪華詰め合わせ。かわちゃんも愛用のオリジナルタンブラーと、サヴァ缶のセットつき！ノーフィッシュノーライフ賞には、全国漁港めぐり市の「海の幸」（3,000円相当）も</p></div></article>
+      <article class="prz rv"><div class="pi"><img src="assets/winter/prize_knife.jpg" alt="堺孝行の三徳包丁" loading="lazy"></div><div class="pb"><span class="by">パートナー 堺孝行</span><h4>さばき名人賞</h4><p>肉も魚も野菜もこれ一本！堺の三徳包丁</p></div></article>
+      <article class="prz rv"><div class="pi"><img src="assets/winter/prize_fryer.jpg" alt="ピーコック魔法瓶のテーブルフライヤー" loading="lazy"></div><div class="pb"><span class="by">パートナー ピーコック魔法瓶</span><h4>食に感動を！賞</h4><p>串揚げを食卓で楽しめる！テーブルフライヤー</p></div></article>
+      <article class="prz rv"><div class="pi"><img src="assets/winter/prize_gyosho.jpg" style="object-fit:contain" alt="メヒカリの魚醤「深輝」" loading="lazy"></div><div class="pb"><span class="by">パートナー まんてん</span><h4>美味しさ“まんてん”賞</h4><p>メヒカリの旨みが詰まった、醸造した魚醤「深輝」3本セット</p></div></article>
+      <article class="prz rv"><div class="pi"><img src="assets/winter/prize_pan.jpg" alt="藤田金属の鉄フライパン" loading="lazy"></div><div class="pb"><span class="by">サポーター 藤田金属</span><h4>楽しく輝く食卓に！賞</h4><p>料理が美味しくなる！長持ちする鉄フライパン。届いてすぐ使える</p></div></article>
+    </div>
+    <p class="note prz-note rv">※写真はイメージです</p>
+    <div class="prize-all solo rv">
+      <b>図鑑を出した人は全員</b>
+      <p>ニューイヤーカードと、認定オリジナルバッジをプレゼント</p>
     </div>
     <p class="gp-last rv">昨年のウィンタースクールでは、<b>152作品</b>の図鑑が集まりました</p>
   </div>
@@ -829,7 +861,7 @@ section.band[id]{scroll-margin-top:12px}
       <dl>
         <dt>対象</dt><dd>年齢・居住地問わず、どなたでも</dd>
         <dt>開催</dt><dd>オンライン（全4回）</dd>
-        <dt>締切</dt><dd>2026年12月8日（火）</dd>
+        <dt>締切</dt><dd>包丁・鮮魚ボックスつき（B〜D）：2026年12月8日（火）<br>参加のみ（A）：2026年12月12日（土）</dd>
       </dl>
       <ul>
         <li>全4回（アーカイブあり）</li>
@@ -947,6 +979,7 @@ section.band[id]{scroll-margin-top:12px}
         <div class="logo-plate"><a href="https://www.furuno.com/jp/" target="_blank" rel="noopener" title="FURUNOの公式サイトへ"><img src="assets/winter/logo_furuno.png" alt="FURUNO" loading="lazy"><span class="ext" aria-hidden="true">公式サイト ↗</span></a></div>
         <p class="catch">海を起点に、未来を見通す。兵庫・西宮発のグローバル企業</p>
         <p>2023年から、かわちゃんが公式アンバサダーを務めています。海で磨いてきた「見えないものを見る」技術を、漁業や船の安全はもちろん、その先の未来へと広げています。「海を未来にプロジェクト」の一環として、このスクールを最初から応援してくださっています。</p>
+        <span class="give">提供：海を未来に賞・ノーフィッシュノーライフ賞（オリジナルグッズ詰め合わせ）</span>
       </div>
     </article>
 
@@ -958,7 +991,7 @@ section.band[id]{scroll-margin-top:12px}
           <div class="logo-plate"><a href="https://aoki-hamono.co.jp/" target="_blank" rel="noopener" title="青木刃物製作所の公式サイトへ"><img src="assets/winter/logo_aoki.png" alt="堺孝行（青木刃物製作所）" loading="lazy"><span class="ext" aria-hidden="true">公式サイト ↗</span></a></div>
           <p class="catch">堺打刃物の伝統と職人技「青木刃物製作所」</p>
           <p>約80年にわたり大阪・堺で包丁をつくり、国内外の料理人に愛される「堺孝行」ブランドを展開。今回は特別に、スクール限定デザインの子ども包丁をつくっていただきました。</p>
-          <span class="give">提供：オリジナル子ども包丁</span>
+          <span class="give">提供：オリジナル子ども包丁・さばき名人賞（三徳包丁）</span>
         </div>
       </article>
       <article class="sp rv">
@@ -978,7 +1011,7 @@ section.band[id]{scroll-margin-top:12px}
           <div class="logo-plate"><a href="https://www.the-peacock.co.jp/" target="_blank" rel="noopener" title="ピーコック魔法瓶の公式サイトへ"><img src="assets/winter/logo_peacock.png" alt="Peacock ピーコック魔法瓶" loading="lazy"><span class="ext" aria-hidden="true">公式サイト ↗</span></a></div>
           <p class="catch">「食に感動を！」ピーコック魔法瓶</p>
           <p>1950年の創業以来の技術と発想力で、水筒やステンレスボトル、電気調理器など、暮らしに寄り添う製品を開発。自分で調理しておいしく食べる喜びを感じてもらえるよう、スクールを応援いただいています。</p>
-          <span class="give">提供：調理家電</span>
+          <span class="give">提供：調理家電・食に感動を！賞（テーブルフライヤー）</span>
         </div>
       </article>
       <article class="sp rv">
@@ -988,7 +1021,7 @@ section.band[id]{scroll-margin-top:12px}
           <div class="logo-plate"><a href="https://www.manten-ff.com/" target="_blank" rel="noopener" title="まんてんの公式サイトへ"><img src="assets/winter/logo_manten.png" alt="まんてん" loading="lazy"><span class="ext" aria-hidden="true">公式サイト ↗</span></a></div>
           <p class="catch">年間約100トンのメヒカリを加工！愛知・豊橋の「まんてん」</p>
           <p>愛知県蒲郡産のメヒカリやニギスを中心に、全国の学校給食や外食向けに製造・加工。未利用魚の活用や食育にも取り組まれています。ふだん出会えない深海魚を通じて、食べる楽しさを届けます。</p>
-          <span class="give">提供：メヒカリ</span>
+          <span class="give">提供：メヒカリ・美味しさ“まんてん”賞（魚醤「深輝」）</span>
         </div>
       </article>
 
@@ -1002,7 +1035,7 @@ section.band[id]{scroll-margin-top:12px}
           <div class="logo-plate"><a href="http://www.fujita-kinzoku.jp/" target="_blank" rel="noopener" title="藤田金属の公式サイトへ"><img src="assets/winter/logo_fujita.png" alt="FUJITA KINZOKU 藤田金属" loading="lazy"><span class="ext" aria-hidden="true">公式サイト ↗</span></a></div>
           <p class="catch">鉄フライパンの「藤田金属」</p>
           <p>1951年の創業以来、ものづくりのまち大阪・八尾で、職人技とアイデアを活かした鉄フライパンをはじめとする調理道具を製造。「料理って楽しい！」を届けるため、スクールを応援いただいています。</p>
-          <span class="give">提供：鉄フライパン</span>
+          <span class="give">提供：鉄フライパン・楽しく輝く食卓に！賞</span>
         </div>
       </article>
 
@@ -1026,9 +1059,9 @@ section.band[id]{scroll-margin-top:12px}
       <details class="rv"><summary>当日の時間に参加できなくても大丈夫？</summary><p>大丈夫です。アーカイブをすべて残すので、あとからでも見返せます。</p></details>
       <details class="rv"><summary>小さい子でもついていける？</summary><p>未就学児も大人も初心者も、親子で一緒に楽しめる内容です。第1回は火も包丁も使わないレンジ料理で、見るだけの参加もOK。包丁を使う回は、保護者の方と一緒に参加してください。</p></details>
       <details class="rv"><summary>顔や声は映る？</summary><p>第1回は見るだけのZoomウェビナーなので、参加者の顔や声は映りません。質問はチャットから送れます。第2回・第3回の参加のしかたは、お申し込みのあとにご案内します。</p></details>
-      <details class="rv"><summary>何を用意すればいい？</summary><p>第1回はスーパーで買える材料と耐熱容器だけ。レシピと買い物リストは事前にお送りします。第2回は、スーパーでアジや好きな魚を買っておいてください（くわしくは前もってご案内します）。</p></details>
-      <details class="rv"><summary>鮮魚ボックスはどうやって届く？</summary><p>千里水産からヤマト便で届きます。定番の魚2匹・珍しい魚2匹・未利用魚1匹の計5匹で、何が入るかはその時の水揚げしだい。魚は選べません。届いたらすぐ冷蔵庫へ入れて、講座でさばくときに使ってください。</p></details>
-      <details class="rv"><summary>申し込みはどこから？</summary><p>STORES（さかなのおにいさんかわちゃんストア）のトップページから、プランを選んでお申し込みください。締切は12月8日（火）です。</p></details>
+      <details class="rv"><summary>何を用意すればいい？</summary><p>第1回はスーパーで買える材料と耐熱容器だけ。レシピと買い物リストは事前にお送りします。第2回は、届いた鮮魚ボックスの魚をさばきます。鮮魚ボックスがない方は、スーパーでアジや好きな魚を買っておいてください（くわしくは前もってご案内します）。</p></details>
+      <details class="rv"><summary>鮮魚ボックスはどうやって届く？</summary><p>千里水産からヤマト便で届きます。定番の魚2匹・珍しい魚2匹・未利用魚1匹の計5匹で、何が入るかはその時の水揚げしだい。魚は選べません。届いたらすぐ冷蔵庫へ入れて、第2回（12/20）の講座でさばきましょう。保存の目安は、お刺身など生で食べるなら届いてから2〜3日、火を通すなら4〜6日です。</p></details>
+      <details class="rv"><summary>申し込みはどこから？</summary><p>STORES（さかなのおにいさんかわちゃんストア）のトップページから、プランを選んでお申し込みください。締切は、包丁・鮮魚ボックスつき（B〜D）が12月8日（火）、参加のみ（A）が12月12日（土）です。</p></details>
       <p class="faq-sub rv">お申し込み前にご確認ください（規約）</p>
       <details class="rv"><summary>個人情報は、どこかに渡りますか？（C・Dプラン）</summary><p>鮮魚ボックスつきの（C）（D）プランは、品質を保って直送するため、製造・発送元の株式会社千里水産からお届けします。そのため、お申し込みいただいた時点で、配送に必要な範囲の個人情報（氏名・住所・電話番号・注文内容）を千里水産に提供することに同意いただいたものとみなします。当ストアと千里水産は、お預かりした個人情報を、配送と配送に関するお問い合わせ対応以外には使いません。<span class="src">（利用規約 第8条）</span></p></details>
       <details class="rv"><summary>届いた鮮魚ボックスに問題があったら？</summary><p>商品が届いた当日か翌日までに、<a href="https://sakana0213.stores.jp/inquiry" target="_blank" rel="noopener">ストアのお問い合わせフォーム</a>からご連絡ください。内容を確認のうえ、製造・発送元の株式会社千里水産と連携して、代わりの品の再送などで対応します。<span class="src">（特定商取引法に基づく表示）</span></p></details>
@@ -1053,7 +1086,7 @@ section.band[id]{scroll-margin-top:12px}
     <div class="hero-cta">
       <a class="cta y" href="https://sakana0213.stores.jp" target="_blank" rel="noopener">STORESで申し込む
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      <div class="count" data-count>締切 12/8（火）まで あと<b>--</b>日</div>
+      <div class="count" data-count>包丁・ボックスつきは 12/8（火）まで あと<b>--</b>日</div>
     </div>
   </div>
 </section>
@@ -1087,15 +1120,30 @@ section.band[id]{scroll-margin-top:12px}
     el.innerHTML=out;
   });
 
-  /* 締切カウントダウン（日本時間 12/8 23:59） */
-  var end = new Date('2026-12-08T23:59:59+09:00').getTime();
+  /* 締切カウントダウン（日本時間）：B〜Dは12/8 23:59、Aは12/12 23:59 */
+  var endBD = new Date('2026-12-08T23:59:59+09:00').getTime();
+  var endA  = new Date('2026-12-12T23:59:59+09:00').getTime();
+  function days(end){return Math.ceil((end-Date.now())/86400000);}
   function tick(){
-    var d = Math.ceil((end-Date.now())/86400000);
+    var now=Date.now(), bdOpen=now<=endBD, aOpen=now<=endA;
+    var d=days(bdOpen?endBD:endA);
+    var label=bdOpen?'包丁・ボックスつきは 12/8（火）まで':'参加のみ（A）は 12/12（土）まで';
+    var shortLabel=bdOpen?'B〜D締切まで':'A締切まで';
     document.querySelectorAll('[data-count]').forEach(function(el){
-      if(d<0){el.textContent='お申し込みは締め切りました';}
-      else if(d===0){el.innerHTML='申込締切は<b>今日</b>まで！';}
-      else el.querySelector('b').textContent=d;
+      var isShort=el.tagName==='SPAN';
+      if(!aOpen){el.textContent='お申し込みは締め切りました';}
+      else if(d===0){el.innerHTML=(isShort?shortLabel+' ':label.replace(/まで$/,'')+'の締切は')+'<b>今日</b>まで！';}
+      else el.innerHTML=(isShort?shortLabel:label)+' あと<b>'+d+'</b>日';
     });
+    if(!bdOpen){
+      document.querySelectorAll('.plan[data-plan="B"],.plan[data-plan="C"],.plan[data-plan="D"]').forEach(function(pl){
+        pl.classList.add('closed');
+        var a=pl.querySelector('.buy'); if(a){a.textContent='受付は終了しました';a.removeAttribute('href');}
+      });
+    }
+    if(!aOpen){
+      var a=document.querySelector('.plan[data-plan="A"] .buy'); if(a){a.textContent='受付は終了しました';a.removeAttribute('href');}
+    }
   }
   tick(); setInterval(tick,60000);
 
