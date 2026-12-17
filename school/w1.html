@@ -568,6 +568,39 @@ details.kgroup .works{padding:4px 16px 18px}
 .kacc[open] summary{border-bottom:2px solid var(--aqua-line)}
 .kacc > .works{margin:0;padding:12px}
 @media (max-width:560px){.kacc > .works{padding:8px}.kacc summary{padding:8px 12px}}
+
+/* 2026-12-17 これまでのスクールのカード：絵の下に白い余白が出ないよう、絵の枠をカードの高さいっぱいにし、
+   すき間は同じ絵をぼかして埋める（文字入りの絵なので切らない＝contain） */
+.ycard{align-items:stretch}
+.ythumb{aspect-ratio:auto;min-height:100%;align-self:stretch;background:var(--aqua-pale);display:flex;align-items:center;justify-content:center}
+.ythumb .ybg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:blur(16px) saturate(1.15);transform:scale(1.25);opacity:.55}
+.ythumb .yimg{position:relative;width:100%;height:auto;max-height:100%;aspect-ratio:1/1;object-fit:contain}
+.ycard.next .ythumb{min-height:160px}
+@media (max-width:1000px) and (min-width:561px){.ythumb{min-height:0;aspect-ratio:1/1}}
+.tcollab{display:flex;flex-wrap:wrap;align-items:center;gap:4px 0}
+.tcollab .tcv{font-weight:700;display:inline-block}
+
+/* 2026-12-17 トップのタイトル「おさかなスクール」をスマホでも1行に */
+.htitle{white-space:nowrap}
+@media (max-width:520px){
+  .htitle-row{gap:6px}
+  .htitle{font-size:min(32px,8.2vw);letter-spacing:.02em}
+  .puni{width:min(46px,11vw)}
+}
+
+/* 2026-12-17 トップの写真：思い出の写真を1枚7秒でゆっくりクロスフェード */
+.hslides{position:relative;aspect-ratio:16/8;background:var(--aqua-pale)}
+.hslides .hs{position:absolute;inset:0;margin:0;opacity:0;animation:hsfade calc(var(--n) * 7s) infinite;animation-delay:calc(var(--i) * 7s - 1.6s)}
+.hslides .hs:first-child{opacity:1}
+.hslides .hs img{width:100%;height:100%;aspect-ratio:auto;object-fit:cover;display:block}
+.hslides figcaption{position:absolute;left:12px;bottom:12px;background:rgba(255,255,255,.9);color:var(--ink);font-size:12px;font-weight:700;padding:4px 12px;border-radius:99px;max-width:calc(100% - 24px)}
+@keyframes hsfade{0%{opacity:0}4%{opacity:1}16.66%{opacity:1}21%{opacity:0}100%{opacity:0}}
+@media (max-width:560px){.hslides{aspect-ratio:4/3}.hslides figcaption{font-size:11px;left:8px;bottom:8px}}
+@media (prefers-reduced-motion: reduce){.hslides .hs{animation:none}.hslides .hs:not(:first-child){display:none}}
+
+/* 2026-12-17 上の帯の「おさかなスクール」と supported by も折り返さない */
+.brand,.sup{white-space:nowrap}
+@media (max-width:400px){.brand{font-size:16px;letter-spacing:.02em}.sup{gap:5px;font-size:10px;letter-spacing:.02em}.sup img{height:13px}}
 </style>
 </head>
 <body>
@@ -576,7 +609,7 @@ details.kgroup .works{padding:4px 16px 18px}
 <header class="bar"><div class="wrap bar-in"><a class="brand" href="index.html">おさかなスクール</a><span class="sup">supported by <img src="img/logo/furuno.png" alt="FURUNO"></span></div></header>
 <header class="phero2"><div class="wrap">
   <p class="pbadges"><span class="kibadge inline"><b>1</b>期生</span><span class="schip win">2023 冬</span><span class="pb-s">ウィンタースクール</span></p>
-  <h1>2024年のカレンダーづくり</h1>
+  <h1><span class="ph">2024年の</span><span class="ph">カレンダーづくり</span></h1>
   <div class="pmain photo"><img src="img/w1/p0.jpg" alt="1期生「2024年のカレンダーづくり」"></div>
   <div class="pinfo"><p class="plead"><span class="ph">子どもたちにとって「絵」は、</span><span class="ph">言葉以上に自分の想いを表現する大切な手段です。</span><span class="ph">抽選で選ばれた31人の小学生が「チーム海」と「チーム川」に分かれ、</span><span class="ph">現役の絵本作家から絵の描き方を学びました。</span><span class="ph">そして「好き」が詰まった、</span><span class="ph">世界に一つだけの2024年のカレンダーを完成させました。</span></p><dl class="pfacts"><div><dt>時期</dt><dd>2023年12月〜2024年1月</dd></div><div><dt>参加</dt><dd><span class="nwb">実習生 31名／</span>研究生 約50名</dd></div><div><dt>かたち</dt><dd>オンライン<span class="nwb">（チーム海・チーム川の2クラス）</span></dd></div></dl></div>
 </div></header>

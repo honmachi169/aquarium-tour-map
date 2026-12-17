@@ -568,6 +568,39 @@ details.kgroup .works{padding:4px 16px 18px}
 .kacc[open] summary{border-bottom:2px solid var(--aqua-line)}
 .kacc > .works{margin:0;padding:12px}
 @media (max-width:560px){.kacc > .works{padding:8px}.kacc summary{padding:8px 12px}}
+
+/* 2026-12-17 これまでのスクールのカード：絵の下に白い余白が出ないよう、絵の枠をカードの高さいっぱいにし、
+   すき間は同じ絵をぼかして埋める（文字入りの絵なので切らない＝contain） */
+.ycard{align-items:stretch}
+.ythumb{aspect-ratio:auto;min-height:100%;align-self:stretch;background:var(--aqua-pale);display:flex;align-items:center;justify-content:center}
+.ythumb .ybg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:blur(16px) saturate(1.15);transform:scale(1.25);opacity:.55}
+.ythumb .yimg{position:relative;width:100%;height:auto;max-height:100%;aspect-ratio:1/1;object-fit:contain}
+.ycard.next .ythumb{min-height:160px}
+@media (max-width:1000px) and (min-width:561px){.ythumb{min-height:0;aspect-ratio:1/1}}
+.tcollab{display:flex;flex-wrap:wrap;align-items:center;gap:4px 0}
+.tcollab .tcv{font-weight:700;display:inline-block}
+
+/* 2026-12-17 トップのタイトル「おさかなスクール」をスマホでも1行に */
+.htitle{white-space:nowrap}
+@media (max-width:520px){
+  .htitle-row{gap:6px}
+  .htitle{font-size:min(32px,8.2vw);letter-spacing:.02em}
+  .puni{width:min(46px,11vw)}
+}
+
+/* 2026-12-17 トップの写真：思い出の写真を1枚7秒でゆっくりクロスフェード */
+.hslides{position:relative;aspect-ratio:16/8;background:var(--aqua-pale)}
+.hslides .hs{position:absolute;inset:0;margin:0;opacity:0;animation:hsfade calc(var(--n) * 7s) infinite;animation-delay:calc(var(--i) * 7s - 1.6s)}
+.hslides .hs:first-child{opacity:1}
+.hslides .hs img{width:100%;height:100%;aspect-ratio:auto;object-fit:cover;display:block}
+.hslides figcaption{position:absolute;left:12px;bottom:12px;background:rgba(255,255,255,.9);color:var(--ink);font-size:12px;font-weight:700;padding:4px 12px;border-radius:99px;max-width:calc(100% - 24px)}
+@keyframes hsfade{0%{opacity:0}4%{opacity:1}16.66%{opacity:1}21%{opacity:0}100%{opacity:0}}
+@media (max-width:560px){.hslides{aspect-ratio:4/3}.hslides figcaption{font-size:11px;left:8px;bottom:8px}}
+@media (prefers-reduced-motion: reduce){.hslides .hs{animation:none}.hslides .hs:not(:first-child){display:none}}
+
+/* 2026-12-17 上の帯の「おさかなスクール」と supported by も折り返さない */
+.brand,.sup{white-space:nowrap}
+@media (max-width:400px){.brand{font-size:16px;letter-spacing:.02em}.sup{gap:5px;font-size:10px;letter-spacing:.02em}.sup img{height:13px}}
 </style>
 </head>
 <body>
@@ -579,8 +612,7 @@ details.kgroup .works{padding:4px 16px 18px}
   <div class="htitle-row"><img class="puni l" src="img/chara/puni_orca.png" alt=""><h1 class="htitle">おさかなスクール</h1><img class="puni r" src="img/chara/puni_shark.png" alt=""></div>
   <p class="supported">supported by <img src="img/logo/furuno.png" alt="FURUNO"></p>
   <p class="k-sub">こどもたちの<span class="mark">「好き」を育てる</span>スクール</p>
-  <div class="hero-photo"><img src="img/s4/kv.jpg" alt="アドベンチャーワールドで開いた発表会に集まった4期生と保護者のみなさん"></div>
-  <p class="hero-cap">4期生の発表会／2025年8月 アドベンチャーワールド</p>
+  <div class="hero-photo hslides" style="--n:6"><figure class="hs" style="--i:0;--n:6"><img src="img/s4/kv.jpg" alt="4期生の発表会／2025年8月 アドベンチャーワールド" style="object-position:center 40%"><figcaption>4期生の発表会／2025年8月 アドベンチャーワールド</figcaption></figure><figure class="hs" style="--i:1;--n:6"><img src="img/s6/kv.jpg" alt="6期生の発表会／2026年9月 神戸須磨シーワールド" style="object-position:center 40%" loading="lazy"><figcaption>6期生の発表会／2026年9月 神戸須磨シーワールド</figcaption></figure><figure class="hs" style="--i:2;--n:6"><img src="img/s6/p1.jpg" alt="ステージに並んだ6期生／2026年9月" style="object-position:center 40%" loading="lazy"><figcaption>ステージに並んだ6期生／2026年9月</figcaption></figure><figure class="hs" style="--i:3;--n:6"><img src="img/s6/p4.jpg" alt="おさかな甲子園 第0回／2026年9月" style="object-position:center 40%" loading="lazy"><figcaption>おさかな甲子園 第0回／2026年9月</figcaption></figure><figure class="hs" style="--i:4;--n:6"><img src="img/s4/p0.jpg" alt="センタードームでの発表会／2025年8月 アドベンチャーワールド" style="object-position:center 40%" loading="lazy"><figcaption>センタードームでの発表会／2025年8月 アドベンチャーワールド</figcaption></figure><figure class="hs" style="--i:5;--n:6"><img src="img/s6/p5.jpg" alt="回答ボードを持って笑顔の子どもたち／2026年9月" style="object-position:center 40%" loading="lazy"><figcaption>回答ボードを持って笑顔の子どもたち／2026年9月</figcaption></figure></div>
   <div class="facts2">
     <div class="f-main"><span class="f-pre">これまでに参加した子どもたち</span><span class="f-big">のべ<b>2,000</b>名以上</span><span class="f-sub">2023年夏のスタートから、毎年夏と冬に開いています</span></div>
     <ul class="f-side">
@@ -615,42 +647,42 @@ details.kgroup .works{padding:4px 16px 18px}
   <div class="ybody"><p class="ytags"><span class="kibadge navy"><b>8</b>期生</span><span class="schip sum">2027 夏</span></p><h3>次のスクールを準備中</h3>
   <p class="tmeta">募集の開始は、公式LINEでいちばんにお知らせします。</p>
   <span class="tgo">公式LINEで受け取る<span class="arrow">&gt;</span></span></div></a></div></div><div class="yrow"><p class="ylabel"><b>2026</b>年</p><div class="ycards"><a class="ycard" href="s6.html">
-  <div class="ythumb"><img src="img/card/s6.jpg" alt="6期生のイラスト" loading="lazy"></div>
+  <div class="ythumb"><img class="ybg" src="img/card/s6.jpg" alt="" aria-hidden="true" loading="lazy"><img class="yimg" src="img/card/s6.jpg" alt="6期生のイラスト" loading="lazy"></div>
   <div class="ybody"><p class="ytags"><span class="kibadge"><b>6</b>期生</span><span class="schip sum">2026 夏</span></p><h3><span class="ph">クイズ図鑑と</span><span class="ph">須磨シーワールド発表会</span></h3>
-  <p class="tmeta"><span class="nw">2026年7月〜9月</span> <span class="nw">36名（実習生）</span><span class="nw">＋研究生 約150名</span></p><p class="tcollab"><span>コラボ</span>神戸須磨シーワールド</p>
+  <p class="tmeta"><span class="nw">2026年7月〜9月</span> <span class="nw">36名（実習生）</span><span class="nw">＋研究生 約150名</span></p><p class="tcollab"><span>コラボ</span><b class="tcv">神戸須磨シーワールド</b></p>
   <span class="tgo">作品36点と記録を見る<span class="arrow">&gt;</span></span></div></a><a class="ycard koshien" href="https://aquarium.yasasea.com/koshien.html" target="_blank" rel="noopener">
-  <div class="ythumb"><img src="img/koshien_card_sq.jpg" alt="おさかな甲子園で会場全体が手を挙げるようす" loading="lazy"></div>
+  <div class="ythumb"><img class="ybg" src="img/koshien_card_sq.jpg" alt="" aria-hidden="true" loading="lazy"><img class="yimg" src="img/koshien_card_sq.jpg" alt="おさかな甲子園で会場全体が手を挙げるようす" loading="lazy"></div>
   <div class="ybody"><p class="ytags"><span class="evbadge">EVENT</span><span class="schip sum">2026 夏</span></p>
   <h3>おさかな甲子園 第0回</h3>
   <p class="tmeta"><span class="nw">2026年9月6日（土）</span> <span class="nw">チーム対抗さかなクイズ大会</span> <span class="nw">協賛 10社</span></p>
   <p class="tcollab"><span>同日開催</span>6期生の発表会</p>
   <span class="tgo">開催レポートを見る<span class="arrow">&gt;</span></span></div></a><a class="ycard" href="w7.html">
-  <div class="ythumb"><img src="img/card/w7.jpg" alt="7期生のイラスト" loading="lazy"></div>
+  <div class="ythumb"><img class="ybg" src="img/card/w7.jpg" alt="" aria-hidden="true" loading="lazy"><img class="yimg" src="img/card/w7.jpg" alt="7期生のイラスト" loading="lazy"></div>
   <div class="ybody"><p class="ytags"><span class="kibadge"><b>7</b>期生</span><span class="schip win">2026 冬</span></p><h3><span class="ph">おうちが</span><span class="ph">おさかな教室に！</span></h3>
   <p class="tmeta"><span class="nw">2026年12月〜2027年1月</span> <span class="nw">約170名（年齢・居住地問わず）</span></p>
   <span class="tgo">開催中・記録を見る<span class="arrow">&gt;</span></span></div></a></div></div><div class="yrow"><p class="ylabel"><b>2025</b>年</p><div class="ycards"><a class="ycard" href="s4.html">
-  <div class="ythumb"><img src="img/card/s4.jpg" alt="4期生のイラスト" loading="lazy"></div>
+  <div class="ythumb"><img class="ybg" src="img/card/s4.jpg" alt="" aria-hidden="true" loading="lazy"><img class="yimg" src="img/card/s4.jpg" alt="4期生のイラスト" loading="lazy"></div>
   <div class="ybody"><p class="ytags"><span class="kibadge"><b>4</b>期生</span><span class="schip sum">2025 夏</span></p><h3>キラボシカード図鑑</h3>
-  <p class="tmeta"><span class="nw">2025年7月〜8月</span> <span class="nw">34名（実習生）</span><span class="nw">＋研究生 約250名</span></p><p class="tcollab"><span>コラボ</span>アドベンチャーワールド</p>
+  <p class="tmeta"><span class="nw">2025年7月〜8月</span> <span class="nw">34名（実習生）</span><span class="nw">＋研究生 約250名</span></p><p class="tcollab"><span>コラボ</span><b class="tcv">アドベンチャーワールド</b></p>
   <span class="tgo">作品34点と記録を見る<span class="arrow">&gt;</span></span></div></a><a class="ycard" href="w5.html">
-  <div class="ythumb"><img src="img/card/w5.jpg" alt="5期生のイラスト" loading="lazy"></div>
+  <div class="ythumb"><img class="ybg" src="img/card/w5.jpg" alt="" aria-hidden="true" loading="lazy"><img class="yimg" src="img/card/w5.jpg" alt="5期生のイラスト" loading="lazy"></div>
   <div class="ybody"><p class="ytags"><span class="kibadge"><b>5</b>期生</span><span class="schip win">2025 冬</span></p><h3>サメ博士になろう！</h3>
-  <p class="tmeta"><span class="nw">2025年12月〜2026年1月</span> <span class="nw">約250名（年齢・居住地問わず）</span></p><p class="tcollab"><span>コラボ</span>沖縄美ら海水族館</p>
+  <p class="tmeta"><span class="nw">2025年12月〜2026年1月</span> <span class="nw">約250名（年齢・居住地問わず）</span></p><p class="tcollab"><span>コラボ</span><b class="tcv">沖縄美ら海水族館</b></p>
   <span class="tgo">作品144点と記録を見る<span class="arrow">&gt;</span></span></div></a></div></div><div class="yrow"><p class="ylabel"><b>2024</b>年</p><div class="ycards"><a class="ycard" href="s2.html">
-  <div class="ythumb"><img src="img/card/s2.jpg" alt="2期生のイラスト" loading="lazy"></div>
+  <div class="ythumb"><img class="ybg" src="img/card/s2.jpg" alt="" aria-hidden="true" loading="lazy"><img class="yimg" src="img/card/s2.jpg" alt="2期生のイラスト" loading="lazy"></div>
   <div class="ybody"><p class="ytags"><span class="kibadge"><b>2</b>期生</span><span class="schip sum">2024 夏</span></p><h3>オリジナルクイズ図鑑</h3>
-  <p class="tmeta"><span class="nw">2024年8月</span> <span class="nw">30名（実習生）</span><span class="nw">＋研究生 約100名</span></p><p class="tcollab"><span>コラボ</span>átoa（神戸）</p>
+  <p class="tmeta"><span class="nw">2024年8月</span> <span class="nw">30名（実習生）</span><span class="nw">＋研究生 約100名</span></p><p class="tcollab"><span>コラボ</span><b class="tcv">átoa（神戸）</b></p>
   <span class="tgo">作品30点と記録を見る<span class="arrow">&gt;</span></span></div></a><a class="ycard" href="w3.html">
-  <div class="ythumb"><img src="img/card/w3.jpg" alt="3期生のイラスト" loading="lazy"></div>
+  <div class="ythumb"><img class="ybg" src="img/card/w3.jpg" alt="" aria-hidden="true" loading="lazy"><img class="yimg" src="img/card/w3.jpg" alt="3期生のイラスト" loading="lazy"></div>
   <div class="ybody"><p class="ytags"><span class="kibadge"><b>3</b>期生</span><span class="schip win">2024 冬</span></p><h3>深海特集</h3>
-  <p class="tmeta"><span class="nw">2024年12月〜2025年1月</span> <span class="nw">約150名（子どもから大人まで）</span></p><p class="tcollab"><span>コラボ</span>竹島水族館</p>
+  <p class="tmeta"><span class="nw">2024年12月〜2025年1月</span> <span class="nw">約150名（子どもから大人まで）</span></p><p class="tcollab"><span>コラボ</span><b class="tcv">竹島水族館</b></p>
   <span class="tgo">作品99点と記録を見る<span class="arrow">&gt;</span></span></div></a></div></div><div class="yrow"><p class="ylabel"><b>2023</b>年</p><div class="ycards"><a class="ycard" href="s0.html">
-  <div class="ythumb"><img src="img/card/s0.jpg" alt="0期生のイラスト" loading="lazy"></div>
+  <div class="ythumb"><img class="ybg" src="img/card/s0.jpg" alt="" aria-hidden="true" loading="lazy"><img class="yimg" src="img/card/s0.jpg" alt="0期生のイラスト" loading="lazy"></div>
   <div class="ybody"><p class="ytags"><span class="kibadge"><b>0</b>期生</span><span class="schip sum">2023 夏</span></p><h3>自分だけの図鑑</h3>
   <p class="tmeta"><span class="nw">2023年夏</span> <span class="nw">15名（0期生）</span></p>
   <span class="tgo">作品15点と記録を見る<span class="arrow">&gt;</span></span></div></a><a class="ycard" href="w1.html">
-  <div class="ythumb"><img src="img/card/w1.jpg" alt="1期生のイラスト" loading="lazy"></div>
-  <div class="ybody"><p class="ytags"><span class="kibadge"><b>1</b>期生</span><span class="schip win">2023 冬</span></p><h3>2024年のカレンダーづくり</h3>
+  <div class="ythumb"><img class="ybg" src="img/card/w1.jpg" alt="" aria-hidden="true" loading="lazy"><img class="yimg" src="img/card/w1.jpg" alt="1期生のイラスト" loading="lazy"></div>
+  <div class="ybody"><p class="ytags"><span class="kibadge"><b>1</b>期生</span><span class="schip win">2023 冬</span></p><h3><span class="ph">2024年の</span><span class="ph">カレンダーづくり</span></h3>
   <p class="tmeta"><span class="nw">2023年12月〜2024年1月</span> <span class="nw">31名（実習生）</span><span class="nw">＋研究生 約50名</span></p>
   <span class="tgo">作品31点と記録を見る<span class="arrow">&gt;</span></span></div></a></div></div></div>
 </div></section>
