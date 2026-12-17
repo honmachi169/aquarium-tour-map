@@ -603,42 +603,6 @@ details.kgroup .works{padding:4px 16px 18px}
 @media (max-width:400px){.brand{font-size:16px;letter-spacing:.02em}.sup{gap:5px;font-size:10px;letter-spacing:.02em}.sup img{height:13px}}
 
 /* ===== 2026-12-17 遊び心 ===== */
-/* ヒーローの泡（うしろでゆっくりのぼる・文字の下） */
-.hero{position:relative;overflow:hidden}
-.hero > .wrap{position:relative;z-index:1}
-.bubbles{position:absolute;inset:0;pointer-events:none;z-index:0}
-.bubbles span{position:absolute;bottom:-40px;border-radius:50%;border:2px solid rgba(28,206,225,.35);background:radial-gradient(circle at 30% 30%,rgba(255,255,255,.9),rgba(205,243,243,.25) 60%);animation:bub linear infinite}
-@keyframes bub{0%{transform:translateY(0) translateX(0);opacity:0}10%{opacity:.9}50%{transform:translateY(-50vh) translateX(14px)}100%{transform:translateY(-110vh) translateX(-8px);opacity:0}}
-
-/* 案内役かわちゃん */
-.guide{display:flex;align-items:flex-end;justify-content:center;gap:10px;margin:18px auto 0;max-width:560px}
-.guide-btn{flex:none;border:0;background:none;padding:0;cursor:pointer;width:78px}
-.guide-btn img{width:100%;height:auto;display:block;transform-origin:50% 100%}
-.guide-btn:hover img,.guide-btn:focus-visible img{animation:wiggle .6s}
-.guide-btn:focus-visible{outline:3px solid var(--coral);outline-offset:4px;border-radius:12px}
-.guide-bubble{position:relative;text-align:left;background:var(--surface);border:2px solid var(--aqua-line);border-radius:18px;padding:10px 14px 9px;font-size:14px;line-height:1.6;font-weight:700;color:var(--ink);box-shadow:0 4px 0 rgba(46,81,116,.07);min-height:48px}
-.guide-bubble::before{content:"";position:absolute;left:-10px;bottom:16px;border:8px solid transparent;border-right-color:var(--aqua-line)}
-.guide-bubble::after{content:"";position:absolute;left:-6px;bottom:17px;border:7px solid transparent;border-right-color:var(--surface)}
-.guide-tap{display:block;margin-top:2px;font-size:11px;color:var(--aqua);font-weight:900;letter-spacing:.04em}
-.guide.pop .guide-bubble{animation:pop .35s}
-@keyframes pop{0%{transform:scale(.94)}60%{transform:scale(1.03)}100%{transform:scale(1)}}
-@keyframes wiggle{0%,100%{transform:rotate(0)}30%{transform:rotate(-7deg)}70%{transform:rotate(6deg)}}
-@media (max-width:520px){.guide{gap:6px}.guide-btn{width:62px}.guide-bubble{font-size:13px;padding:8px 12px}}
-
-/* 水深メーター（左下・小さく。上へ戻るボタンは右下なので重ならない） */
-.depth{position:fixed;left:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:6;display:flex;align-items:stretch;gap:8px;background:rgba(255,255,255,.94);border:2px solid var(--aqua-line);border-radius:14px;padding:7px 12px 7px 8px;box-shadow:0 4px 0 rgba(46,81,116,.08);opacity:0;transform:translateY(12px);transition:opacity .3s,transform .3s;pointer-events:none}
-.depth.show{opacity:1;transform:none}
-.d-bar{width:6px;border-radius:99px;background:var(--aqua-pale);position:relative;overflow:hidden}
-.d-bar i{position:absolute;left:0;top:0;width:100%;height:0;background:linear-gradient(var(--aqua),var(--navy));border-radius:99px}
-.d-t{display:flex;flex-direction:column;line-height:1.25}
-.d-k{font-size:10px;font-weight:700;color:var(--ink-soft);letter-spacing:.06em}
-.d-n{font-family:var(--f-num);font-size:17px;color:var(--navy);font-variant-numeric:tabular-nums;white-space:nowrap}
-.d-n small{font-family:inherit;font-size:11px;margin-left:2px}
-.d-z{font-size:11px;font-weight:900;color:var(--ink)}
-.depth.bottom{border-color:var(--gold)}
-.depth.pop{animation:pop .5s}
-@media (max-width:520px){.depth{left:10px;padding:5px 10px 5px 6px}.d-n{font-size:15px}}
-
 /* キャラがはねる */
 .boing{animation:boing .55s}
 @keyframes boing{0%{translate:0 0}35%{translate:0 -14px}60%{translate:0 0}80%{translate:0 -5px}100%{translate:0 0}}
@@ -649,9 +613,7 @@ details.kgroup .works{padding:4px 16px 18px}
 .ycard:hover::after{opacity:1;transform:translateX(-6px)}
 
 @media (prefers-reduced-motion: reduce){
-  .bubbles{display:none}
-  .guide-btn:hover img,.guide.pop .guide-bubble,.boing,.depth.pop{animation:none}
-  .depth{transition:none}
+  .boing{animation:none}
 }
 </style>
 </head>
@@ -753,67 +715,10 @@ details.kgroup .works{padding:4px 16px 18px}
   b.addEventListener('click',function(e){ e.preventDefault(); window.scrollTo({top:0,behavior:'smooth'}); });
 })();
 
-/* 2026-12-17 遊び心：案内役かわちゃん・水深メーター・数字のカウントアップ・キャラがはねる。
+/* 2026-12-17 遊び心：数字のカウントアップ・キャラがはねる（案内役・水深メーター・泡は 12/17 かわちゃん判断で外した）。
    情報は隠さない／動きを減らす設定では動かさない／保存は localStorage だけ */
 (function(){
   var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-  /* --- 案内役かわちゃん：時間帯のあいさつ → 押すたびに「へぇ」豆知識 --- */
-  var g = document.querySelector('.guide');
-  if (g) {
-    var say = g.querySelector('.guide-say'), btn = g.querySelector('.guide-btn');
-    var h = new Date().getHours();
-    var hello = h < 5 ? '夜ふかしさん、いらっしゃい！ 深海魚も起きてる時間だよ'
-      : h < 11 ? 'おはよう！ 朝の海へようこそ'
-      : h < 16 ? 'こんにちは！ おさかなスクールへようこそ'
-      : h < 19 ? 'こんばんは！ 夕方の海もきれいだよ'
-      : 'こんばんは！ 夜の水族館気分でゆっくり見ていってね';
-    var visited = 0;
-    try { visited = +localStorage.getItem('osk_visit') || 0; localStorage.setItem('osk_visit', visited + 1); } catch(e) {}
-    if (visited > 0) hello = 'また来てくれたの？ うれしい！ ' + hello.replace(/^[^！]*！\s*/, '');
-    say.textContent = hello;
-    var hee = [
-      'タツノオトシゴは、オスがおなかの袋で赤ちゃんを育てるんだよ',
-      'クマノミは、グループでいちばん大きい子がメスになるんだ',
-      'タコには心臓が3つあるんだって',
-      'イカの血は青いんだ。銅を使って酸素を運んでいるからだよ',
-      'サメの歯は、抜けても何度でも生え替わるんだ',
-      'ヒラメも、生まれたときは目が体の両側にあるんだよ',
-      'マンボウの赤ちゃんは、トゲトゲの金平糖みたいな形なんだ',
-      'アジの体の横にある硬いうろこは「ぜいご」っていうんだよ',
-      'ウツボは、のどの奥にもう1つのアゴを持っているんだ',
-      'メヒカリは、目が青緑に光って見えるからこの名前なんだって'
-    ];
-    var i = Math.floor(Math.random() * hee.length), n = 0;
-    btn.addEventListener('click', function(){
-      n++;
-      say.textContent = n % 6 === 0
-        ? 'もっと知りたくなったら、スクールで一緒に調べよう！ 募集は公式LINEでお知らせするよ'
-        : 'へぇ〜その' + n + '：' + hee[i++ % hee.length];
-      g.classList.remove('pop'); void g.offsetWidth; g.classList.add('pop');
-    });
-  }
-
-  /* --- 水深メーター：下へスクロールするほど深くもぐる --- */
-  var m = document.querySelector('.depth');
-  if (m) {
-    var v = m.querySelector('.d-v'), z = m.querySelector('.d-z'), bar = m.querySelector('.d-bar i');
-    var zones = [[0,'波打ちぎわ'],[30,'サンゴ礁'],[200,'たそがれゾーン'],[1000,'まっくらな深海']];
-    var MAX = 2000, done = false;  // いちばん下で水深2,000m
-    function upd(){
-      var H = document.documentElement.scrollHeight - innerHeight;
-      var r = H > 0 ? Math.min(1, Math.max(0, scrollY / H)) : 0;
-      var d = Math.round(Math.pow(r, 1.6) * MAX);
-      v.textContent = d.toLocaleString();
-      var name = zones[0][1]; zones.forEach(function(q){ if (d >= q[0]) name = q[1]; });
-      z.textContent = r > 0.985 ? '海の底に到着！' : name;
-      bar.style.height = (r * 100) + '%';
-      m.classList.toggle('show', scrollY > 300);
-      m.classList.toggle('bottom', r > 0.985);
-      if (r > 0.985 && !done) { done = true; m.classList.add('pop'); }
-    }
-    addEventListener('scroll', upd, {passive:true}); addEventListener('resize', upd); upd();
-  }
 
   /* --- 数字のカウントアップ（はじめから正しい数字が書いてあり、見えたときだけ0から数える） --- */
   if (!reduce && 'IntersectionObserver' in window) {
