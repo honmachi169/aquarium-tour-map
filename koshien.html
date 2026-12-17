@@ -133,6 +133,18 @@ img{display:block;max-width:100%}
 .facts .hi{border-color:var(--aqua)}
 .facts .hi .big{color:var(--coral)}
 .facts-note{font-size:12px;color:var(--ink-soft);font-weight:500;margin:14px 0 0;line-height:1.8}
+/* 2026-12-17 数字はファーストビューに（キャッチの直下）。スマホでは5つを3＋2の小さめに */
+.fv-facts{margin:22px 0 0}
+.nb{display:inline-block}
+@media (max-width:640px){
+  .fv-facts{margin-top:16px}
+  .facts{grid-template-columns:repeat(6,1fr);gap:8px}
+  .facts li{grid-column:span 2;padding:10px 4px;border-width:2px;border-radius:14px}
+  .facts li:nth-child(4),.facts li:nth-child(5){grid-column:span 3}
+  .facts .big{font-size:clamp(14px,4.3vw,20px)}
+  .facts .label{font-size:11px;margin-top:4px;line-height:1.45}
+  .facts-note{font-size:10.5px;margin-top:8px;line-height:1.6}
+}
 
 /* ---- 波 ---- */
 .wave{display:block;width:100%;height:auto}
@@ -276,11 +288,21 @@ footer.page{padding:48px 0 60px;text-align:center;font-size:13px;color:var(--ink
   <div class="wrap">
     <img class="logo" src="assets/koshien/logo_koshien.png" alt="おさかな甲子園 2026">
     <p class="supported">supported by <img src="assets/koshien/furuno.png" alt="FURUNO"></p>
-    <p class="k-sub">さかな好きの子どもたちが<span class="mark">主役になれる場所</span></p>
+    <p class="k-sub"><span class="nb">さかな好きの子どもたちが</span><span class="mark nb">主役になれる場所</span></p>
+    <div class="fv-facts">
+    <ul class="facts">
+      <li><span class="big"><span data-count="180000">180,000</span><span class="unit">回超</span></span><span class="label">SNSでの閲覧</span></li>
+      <li><span class="big"><span data-count="5000">5,000</span><span class="unit">回超</span></span><span class="label"><span class="nb">YouTubeライブの</span><span class="nb">視聴</span></span></li>
+      <li class="hi"><span class="big"><span data-count="92">92</span><span class="unit">%</span></span><span class="label">イベント満足度</span></li>
+      <li class="hi"><span class="big"><span data-count="92">92</span><span class="unit">%</span></span><span class="label">来年も参加したい</span></li>
+      <li><span class="big"><span data-count="10">10</span><span class="unit">社</span></span><span class="label"><span class="nb">ご協賛いただいた</span><span class="nb">企業</span></span></li>
+    </ul>
+    <p class="facts-note">満足度の2項目は、参加者アンケート51件のうち「非常に満足・満足」「参加したい」と回答した方の割合です。</p>
+    </div>
     <div class="hero-photo">
       <img src="assets/koshien/hero_group.jpg" alt="第0回おさかな甲子園に参加した子どもたちとスタッフの集合写真">
     </div>
-    <p class="hero-cap">第0回／2026年9月6日（土）神戸須磨シーワールド オルカホール</p>
+    <p class="hero-cap"><span class="nb">第0回／2026年9月6日（土）</span><span class="nb">神戸須磨シーワールド オルカホール</span></p>
 
     <div class="venue">
       <span class="k">会場</span>
@@ -288,17 +310,9 @@ footer.page{padding:48px 0 60px;text-align:center;font-size:13px;color:var(--ink
       <span class="hall">オルカホール</span>
     </div>
     <div class="joiners">
-      <p class="j1">これまでのべ<span class="n">2,000</span>人が学んできた「おさかなスクール」</p>
+      <p class="j1">これまでのべ<span class="n" data-count="2000">2,000</span>人が学んできた「おさかなスクール」</p>
       <p class="j2">そのスクール生たちが、日本各地から集結しました</p>
     </div>
-    <ul class="facts">
-      <li><span class="big">180,000<span class="unit">回超</span></span><span class="label">SNSでの閲覧</span></li>
-      <li><span class="big">5,000<span class="unit">回超</span></span><span class="label">YouTubeライブの視聴</span></li>
-      <li class="hi"><span class="big">92<span class="unit">%</span></span><span class="label">イベント満足度</span></li>
-      <li class="hi"><span class="big">92<span class="unit">%</span></span><span class="label">来年も参加したい</span></li>
-      <li><span class="big">10<span class="unit">社</span></span><span class="label">ご協賛いただいた企業</span></li>
-    </ul>
-    <p class="facts-note">満足度の2項目は、参加者アンケート51件のうち「非常に満足・満足」「参加したい」と回答した方の割合です。</p>
   </div>
 </header>
 
@@ -516,5 +530,11 @@ footer.page{padding:48px 0 60px;text-align:center;font-size:13px;color:var(--ink
     <p>主催：株式会社やさしいうみ</p>
   </div>
 </footer>
+<script>/* 2026-12-17 数字のカウントアップ（はじめから正しい数字が書いてあり、見えたときだけ0から数える） */
+(function(){if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window))return;
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;io.unobserve(e.target);
+var el=e.target,end=+el.getAttribute('data-count'),t0=null;function step(t){if(!t0)t0=t;var p=Math.min(1,(t-t0)/1300);p=1-Math.pow(1-p,3);
+el.textContent=Math.round(end*p).toLocaleString();if(p<1)requestAnimationFrame(step);}requestAnimationFrame(step);});},{threshold:.5});
+document.querySelectorAll('[data-count]').forEach(function(el){io.observe(el);});})();</script>
 </body>
 </html>

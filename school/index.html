@@ -615,6 +615,29 @@ details.kgroup .works{padding:4px 16px 18px}
 @media (prefers-reduced-motion: reduce){
   .boing{animation:none}
 }
+
+/* 2026-12-17 数字はファーストビューに（写真より上）。スマホでは小さくまとめて1画面に収める */
+.hero .facts2{margin:22px 0 0}
+.hero .hslides{margin-top:18px}
+@media (max-width:560px){
+  .hero .facts2{gap:8px;margin-top:14px}
+  .f-main{padding:12px 10px;border-radius:16px}
+  .f-pre{font-size:12px}
+  .f-big{font-size:18px}
+  .f-big b{font-size:2.3em}
+  .f-sub{font-size:11px}
+  .f-side{grid-template-columns:repeat(3,1fr);gap:6px}
+  .f-side li{padding:8px 4px;border-width:2px;border-radius:14px}
+  .f-side li:last-child{grid-column:auto}
+  .f-side .big{font-size:20px}
+  .f-side .big2{font-size:13px}
+  .f-side .label{font-size:10.5px;margin-top:2px;line-height:1.45}
+  .pc-only{display:none}
+  .hero .hslides{margin-top:14px}
+}
+.sp-only{display:none}
+@media (max-width:560px){.sp-only{display:inline}}
+@media (max-width:380px){.f-side .big2{font-size:12px;white-space:nowrap}}
 </style>
 </head>
 <body>
@@ -626,15 +649,15 @@ details.kgroup .works{padding:4px 16px 18px}
   <div class="htitle-row"><img class="puni l" src="img/chara/puni_orca.png" alt=""><h1 class="htitle">おさかなスクール</h1><img class="puni r" src="img/chara/puni_shark.png" alt=""></div>
   <p class="supported">supported by <img src="img/logo/furuno.png" alt="FURUNO"></p>
   <p class="k-sub">こどもたちの<span class="mark">「好き」を育てる</span>スクール</p>
-  <div class="hero-photo hslides" style="--n:6"><figure class="hs" style="--i:0;--n:6"><img src="img/s4/kv.jpg" alt="4期生の発表会／2025年8月 アドベンチャーワールド" style="object-position:center 40%"><figcaption>4期生の発表会／2025年8月 アドベンチャーワールド</figcaption></figure><figure class="hs" style="--i:1;--n:6"><img src="img/s6/kv.jpg" alt="6期生の発表会／2026年9月 神戸須磨シーワールド" style="object-position:center 40%" loading="lazy"><figcaption>6期生の発表会／2026年9月 神戸須磨シーワールド</figcaption></figure><figure class="hs" style="--i:2;--n:6"><img src="img/s6/p1.jpg" alt="ステージに並んだ6期生／2026年9月" style="object-position:center 40%" loading="lazy"><figcaption>ステージに並んだ6期生／2026年9月</figcaption></figure><figure class="hs" style="--i:3;--n:6"><img src="img/s6/p4.jpg" alt="おさかな甲子園 第0回／2026年9月" style="object-position:center 40%" loading="lazy"><figcaption>おさかな甲子園 第0回／2026年9月</figcaption></figure><figure class="hs" style="--i:4;--n:6"><img src="img/s4/p0.jpg" alt="センタードームでの発表会／2025年8月 アドベンチャーワールド" style="object-position:center 40%" loading="lazy"><figcaption>センタードームでの発表会／2025年8月 アドベンチャーワールド</figcaption></figure><figure class="hs" style="--i:5;--n:6"><img src="img/s6/p5.jpg" alt="回答ボードを持って笑顔の子どもたち／2026年9月" style="object-position:center 40%" loading="lazy"><figcaption>回答ボードを持って笑顔の子どもたち／2026年9月</figcaption></figure></div>
   <div class="facts2">
     <div class="f-main"><span class="f-pre">これまでに参加した子どもたち</span><span class="f-big">のべ<b data-count="2000">2,000</b>名以上</span><span class="f-sub">2023年夏のスタートから、毎年夏と冬に開いています</span></div>
     <ul class="f-side">
       <li><span class="big">8<span class="unit">回開催</span></span><span class="label">2023年夏から</span></li>
-      <li><span class="big2">全国・海外から</span><span class="label">北海道・石垣島・韓国・タイなど、オンラインで参加</span></li>
-      <li><span class="big"><span data-count="389">389</span><span class="unit">作品</span></span><span class="label">子どもたちの作品を公開中</span></li>
+      <li><span class="big2">全国・海外から</span><span class="label"><span class="pc-only">北海道・石垣島・韓国・タイなど、オンラインで参加</span><span class="sp-only">北海道から<br>海外まで</span></span></li>
+      <li><span class="big"><span data-count="389">389</span><span class="unit">作品</span></span><span class="label"><span class="pc-only">子どもたちの作品を公開中</span><span class="sp-only">作品を公開中</span></span></li>
     </ul>
   </div>
+  <div class="hero-photo hslides" style="--n:6"><figure class="hs" style="--i:0;--n:6"><img src="img/s4/kv.jpg" alt="4期生の発表会／2025年8月 アドベンチャーワールド" style="object-position:center 40%"><figcaption>4期生の発表会／2025年8月 アドベンチャーワールド</figcaption></figure><figure class="hs" style="--i:1;--n:6"><img src="img/s6/kv.jpg" alt="6期生の発表会／2026年9月 神戸須磨シーワールド" style="object-position:center 40%" loading="lazy"><figcaption>6期生の発表会／2026年9月 神戸須磨シーワールド</figcaption></figure><figure class="hs" style="--i:2;--n:6"><img src="img/s6/p1.jpg" alt="ステージに並んだ6期生／2026年9月" style="object-position:center 40%" loading="lazy"><figcaption>ステージに並んだ6期生／2026年9月</figcaption></figure><figure class="hs" style="--i:3;--n:6"><img src="img/s6/p4.jpg" alt="おさかな甲子園 第0回／2026年9月" style="object-position:center 40%" loading="lazy"><figcaption>おさかな甲子園 第0回／2026年9月</figcaption></figure><figure class="hs" style="--i:4;--n:6"><img src="img/s4/p0.jpg" alt="センタードームでの発表会／2025年8月 アドベンチャーワールド" style="object-position:center 40%" loading="lazy"><figcaption>センタードームでの発表会／2025年8月 アドベンチャーワールド</figcaption></figure><figure class="hs" style="--i:5;--n:6"><img src="img/s6/p5.jpg" alt="回答ボードを持って笑顔の子どもたち／2026年9月" style="object-position:center 40%" loading="lazy"><figcaption>回答ボードを持って笑顔の子どもたち／2026年9月</figcaption></figure></div>
 </div></header>
 <section class="sec about"><div class="wrap narrow">
 <h2 class="h2"><span class="h2-en">ABOUT</span>おさかなスクールとは</h2>

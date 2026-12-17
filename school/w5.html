@@ -615,6 +615,29 @@ details.kgroup .works{padding:4px 16px 18px}
 @media (prefers-reduced-motion: reduce){
   .boing{animation:none}
 }
+
+/* 2026-12-17 数字はファーストビューに（写真より上）。スマホでは小さくまとめて1画面に収める */
+.hero .facts2{margin:22px 0 0}
+.hero .hslides{margin-top:18px}
+@media (max-width:560px){
+  .hero .facts2{gap:8px;margin-top:14px}
+  .f-main{padding:12px 10px;border-radius:16px}
+  .f-pre{font-size:12px}
+  .f-big{font-size:18px}
+  .f-big b{font-size:2.3em}
+  .f-sub{font-size:11px}
+  .f-side{grid-template-columns:repeat(3,1fr);gap:6px}
+  .f-side li{padding:8px 4px;border-width:2px;border-radius:14px}
+  .f-side li:last-child{grid-column:auto}
+  .f-side .big{font-size:20px}
+  .f-side .big2{font-size:13px}
+  .f-side .label{font-size:10.5px;margin-top:2px;line-height:1.45}
+  .pc-only{display:none}
+  .hero .hslides{margin-top:14px}
+}
+.sp-only{display:none}
+@media (max-width:560px){.sp-only{display:inline}}
+@media (max-width:380px){.f-side .big2{font-size:12px;white-space:nowrap}}
 </style>
 </head>
 <body>
