@@ -1,6 +1,6 @@
 {
   "goal": 100,
-  "updated": "2026-12-01",
+  "updated": "2026-12-19",
   "channel_id": "UCNpTW5hGX4mKr3hxFu_nReA",
   "playlist_id": "PLwIrAkVy515qoChunTYoWg5JPzCoy2HdP",
   "note": "fee=大人料金、child=子ども(小中学生中心)料金、infant=幼児料金（年齢区分を括弧書き）、duration=所要時間の目安、closed=休館日。2026年7月に各公式サイト・観光サイトを調査した値。photoフィールドにURLか assets/内のパスを入れるとカード・吹き出しに表示される",
@@ -3037,6 +3037,38 @@
         "🐾 ふれあい": 5
       },
       "tier": "一般"
+    },
+    {
+      "no": 48,
+      "name": "名古屋シーライフ水族館",
+      "pref": "愛知県",
+      "lat": 35.0506,
+      "lng": 136.8437,
+      "url": "https://www.legoland.jp/",
+      "fee": "1,800円〜(変動)",
+      "child": "変動制",
+      "closed": "不定休",
+      "visited": true,
+      "animals": [
+        "エイ",
+        "サメ",
+        "クマノミ"
+      ],
+      "tags": [
+        "rain",
+        "kids",
+        "same",
+        "baby"
+      ],
+      "access": "あおなみ線「金城ふ頭駅」から徒歩約10分",
+      "goshuin": "あり（2026年10月開始）",
+      "highlight": "金城ふ頭にある体験型の水族館！エイやサメ、クマノミに会える🐟",
+      "videos": [
+        {
+          "id": "xeDnONoJ9jc",
+          "title": "名古屋シーライフ水族館（全国すいぞくかんツアー 第53弾）"
+        }
+      ]
     }
   ],
   "unvisited": [
@@ -4767,32 +4799,6 @@
         "ギンブナ"
       ],
       "tier": "一般"
-    },
-    {
-      "name": "名古屋シーライフ水族館",
-      "pref": "愛知県",
-      "lat": 35.0506,
-      "lng": 136.8437,
-      "url": "https://www.legoland.jp/",
-      "fee": "1,800円〜(変動)",
-      "child": "変動制",
-      "closed": "不定休",
-      "comment": "レゴランド隣接！レゴ×お魚の体験型水族館",
-      "visited": false,
-      "animals": [
-        "エイ",
-        "サメ",
-        "クマノミ"
-      ],
-      "tags": [
-        "rain",
-        "kids",
-        "same",
-        "baby"
-      ],
-      "access": "あおなみ線「金城ふ頭駅」から徒歩約10分",
-      "tier": "一般",
-      "goshuin": "あり（2026年10月開始）"
     },
     {
       "name": "鳥羽湾めぐりとイルカ島",

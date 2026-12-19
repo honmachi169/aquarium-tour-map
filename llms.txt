@@ -110,6 +110,7 @@
 - アクアマリンふくしま（福島県）：チンアナゴ、マンボウ — https://aquarium.yasasea.com/spot/044.html
 - 鶴岡市立加茂水族館（東北エプソンアクアリウムかもすい）（山形県）：クラゲ — https://aquarium.yasasea.com/spot/045.html
 - カワスイ 川崎水族館（神奈川県）：ピラルク、ナマズ — https://aquarium.yasasea.com/spot/047.html
+- 名古屋シーライフ水族館（愛知県）：エイ、サメ、クマノミ — https://aquarium.yasasea.com/spot/048.html
 - 生物多様性センター（大阪府）：淀川の天然記念物イタセンパラをはじめ、大阪の淡水魚や生きものを展示するプチ水族館 — https://aquarium.yasasea.com/spot/u000.html
 - 広島もとまち水族館（広島県）：2025年10月オープン、パセーラ7階の都市型水族館。「生命の舞台」がテーマで6 — https://aquarium.yasasea.com/spot/u001.html
 - シン・マリホ水族館（広島県）：2025年12月アルパーク東棟にオープン。旧マリホ水族館の約2倍の広さ、9エリア — https://aquarium.yasasea.com/spot/u002.html
@@ -174,105 +175,104 @@
 - 南知多ビーチランド（愛知県）：イルカ、アシカ、ペンギン — https://aquarium.yasasea.com/spot/u061.html
 - 碧南海浜水族館（愛知県）：三河湾の生きものをじっくり学べる地域密着館 — https://aquarium.yasasea.com/spot/u062.html
 - ぎょぎょランド（赤塚山公園）（愛知県）：豊川の生きものに会える無料の淡水魚水族館 — https://aquarium.yasasea.com/spot/u063.html
-- 名古屋シーライフ水族館（愛知県）：エイ、サメ、クマノミ — https://aquarium.yasasea.com/spot/u064.html
-- 鳥羽湾めぐりとイルカ島（三重県）：イルカ、アシカ、カワウソ — https://aquarium.yasasea.com/spot/u065.html
-- 紀宝町ウミガメ公園（三重県）：ウミガメ — https://aquarium.yasasea.com/spot/u066.html
-- 赤目滝水族館（三重県）：オオサンショウウオ — https://aquarium.yasasea.com/spot/u067.html
-- 高槻市立自然博物館 あくあぴあ芥川（大阪府）：芥川の生きものに会える無料の自然博物館 — https://aquarium.yasasea.com/spot/u068.html
-- 奈良金魚ミュージアム（奈良県）：金魚 — https://aquarium.yasasea.com/spot/u069.html
-- 和歌山県立自然博物館（和歌山県）：和歌山の海の大水槽がある博物館 — https://aquarium.yasasea.com/spot/u070.html
-- 串本海中公園（和歌山県）：ウミガメ、サンゴ — https://aquarium.yasasea.com/spot/u071.html
-- 太地町立くじらの博物館（和歌山県）：クジラ、マダライルカ、バンドウイルカ — https://aquarium.yasasea.com/spot/u072.html
-- 京都大学白浜水族館（和歌山県）：大学研究所の水族館！白浜の海の生きもの専門 — https://aquarium.yasasea.com/spot/u073.html
-- すさみ町立エビとカニの水族館（和歌山県）：イセエビ、ヤドカリ — https://aquarium.yasasea.com/spot/u074.html
-- 城崎マリンワールド（兵庫県）：イルカ、アシカ、ペンギン — https://aquarium.yasasea.com/spot/u075.html
-- みなとやま水族館（兵庫県）：カワウソ — https://aquarium.yasasea.com/spot/u076.html
-- 淡路じゃのひれドルフィンファーム（兵庫県）：イルカ — https://aquarium.yasasea.com/spot/u077.html
-- とっとり賀露かにっこ館（鳥取県）：カニ — https://aquarium.yasasea.com/spot/u078.html
-- 島根県立しまね海洋館アクアス（島根県）：シロイルカ、ペンギン、アシカ — https://aquarium.yasasea.com/spot/u079.html
-- 渋川マリン水族館（岡山県）：ゴマフアザラシ、ウミガメ — https://aquarium.yasasea.com/spot/u080.html
-- 宮島水族館 みやじマリン（広島県）：アシカ、コツメカワウソ — https://aquarium.yasasea.com/spot/u081.html
-- 福山大学マリンバイオセンター水族館（広島県）：マダイ、コブダイ、タツノオトシゴ — https://aquarium.yasasea.com/spot/u082.html
-- なぎさ水族館（山口県）：周防大島の小さな水族館。日本最大級のニホンアワサンゴ — https://aquarium.yasasea.com/spot/u083.html
-- 日和佐うみがめ博物館カレッタ（徳島県）：ウミガメ — https://aquarium.yasasea.com/spot/u084.html
-- モラスコむぎ（徳島県）：漁師さんの水族館＋貝の資料館 — https://aquarium.yasasea.com/spot/u085.html
-- 海洋自然博物館マリンジャム（徳島県）：クマノミ — https://aquarium.yasasea.com/spot/u086.html
-- 新屋島水族館（香川県）：イルカ、ペンギン、コツメカワウソ — https://aquarium.yasasea.com/spot/u087.html
-- 日本ドルフィンセンター（香川県）：イルカ — https://aquarium.yasasea.com/spot/u088.html
-- 虹の森公園おさかな館（愛媛県）：四万十川の生きものとペンギンがいる道の駅水族館 — https://aquarium.yasasea.com/spot/u089.html
-- ドルフィンファームしまなみ（愛媛県）：イルカ — https://aquarium.yasasea.com/spot/u090.html
-- 桂浜水族館（高知県）：カリフォルニアアシカ、フンボルトペンギン、カワウソ — https://aquarium.yasasea.com/spot/u091.html
-- 四万十川学遊館あきついお（高知県）：アカメ、ピラルクー — https://aquarium.yasasea.com/spot/u092.html
-- 足摺海洋館 SATOUMI（高知県）：マンボウ、アオウミガメ、ウミウシ — https://aquarium.yasasea.com/spot/u093.html
-- むろと廃校水族館（高知県）：ウミガメ、ブリ — https://aquarium.yasasea.com/spot/u094.html
-- 筑後川防災施設くるめウス（福岡県）：筑後川の魚たちに会える無料施設 — https://aquarium.yasasea.com/spot/u095.html
-- やながわ有明海水族館（福岡県）：ムツゴロウ、ワラスボ、トビハゼ — https://aquarium.yasasea.com/spot/u096.html
-- 鹿島市干潟交流館なな海（佐賀県）：有明海の干潟の生きもの＋ガタリンピックの聖地 — https://aquarium.yasasea.com/spot/u097.html
-- 壱岐イルカパーク＆リゾート（長崎県）：イルカ — https://aquarium.yasasea.com/spot/u098.html
-- うみたま体験パーク つくみイルカ島（大分県）：イルカ、ペンギン — https://aquarium.yasasea.com/spot/u099.html
-- 番匠おさかな館（大分県）：オオウナギ、アカメ — https://aquarium.yasasea.com/spot/u100.html
-- わくわく海中水族館シードーナツ（熊本県）：イルカ — https://aquarium.yasasea.com/spot/u101.html
-- 高千穂峡淡水魚水族館（宮崎県）：ヤマメ、オヤニラミ、アカメ — https://aquarium.yasasea.com/spot/u102.html
-- すみえファミリー水族館（宮崎県）：延岡・須美江海水浴場そばのちいさな水族館 — https://aquarium.yasasea.com/spot/u103.html
-- 出の山淡水魚水族館（宮崎県）：チョウザメ、オオサンショウウオ、ピラルクー — https://aquarium.yasasea.com/spot/u104.html
-- 大淀川学習館（宮崎県）：大淀川の自然を学べる無料施設 — https://aquarium.yasasea.com/spot/u105.html
-- 志布志湾大黒イルカランド（宮崎県）：イルカ — https://aquarium.yasasea.com/spot/u106.html
-- 奄美海洋展示館（鹿児島県）：アオウミガメ、ウツボ — https://aquarium.yasasea.com/spot/u107.html
-- 黒島研究所（沖縄県）：アオウミガメ、タイマイ — https://aquarium.yasasea.com/spot/u108.html
-- DMMかりゆし水族館（沖縄県）：コツメカワウソ、ペンギン、マイクロブタ — https://aquarium.yasasea.com/spot/u109.html
-- きんたい廃校博物館（きんぱく）（大阪府）：ニッポンバラタナゴ — https://aquarium.yasasea.com/spot/u110.html
-- アクア東条（兵庫県）：ウーパールーパー — https://aquarium.yasasea.com/spot/u111.html
-- 市場水族館（新屋島水族館 仮設）（香川県）：フンボルトペンギン、コツメカワウソ、カクレクマノミ — https://aquarium.yasasea.com/spot/u112.html
-- 玄海海中展望塔（佐賀県）：日本海で唯一の海中展望塔！波戸岬から86mの桟橋を渡ると、水深7mの窓に天然の魚 — https://aquarium.yasasea.com/spot/u113.html
-- 伊万里湾カブトガニの館（佐賀県）：カブトガニ — https://aquarium.yasasea.com/spot/u114.html
-- 足摺海底館（高知県）：竜串の見残し湾に立つ海中展望塔。1972年開館、水深7mの丸窓から天然のサンゴや — https://aquarium.yasasea.com/spot/u115.html
-- ブセナ海中公園 海中展望塔（沖縄県）：沖縄本島唯一の海中展望塔！服のまま沖縄の海の中へ。クジラ型グラスボートとのセット — https://aquarium.yasasea.com/spot/u116.html
-- かつうら海中公園 海中展望塔（千葉県）：沖合60mの海上に立つ関東の海中展望塔。寒流と暖流が出会う海で、年間約90種の生 — https://aquarium.yasasea.com/spot/u117.html
-- 白浜海中展望塔（コーラルプリンセス）（和歌山県）：ホテルシーモア沖合100mに立つ全天候型の海中展望塔。360度・12ヶ所の丸窓か — https://aquarium.yasasea.com/spot/u118.html
-- 海とくらしの史料館（鳥取県）：水がないけど、まるでどこよりも豪華な水族館、少しだけ干物の匂いがす…！？国内最大 — https://aquarium.yasasea.com/spot/u119.html
-- 世界のメダカ館（東山動植物園）（愛知県）：アジア各地に生息するメダカ約28種を展示する、世界でも珍しいメダカ専門館 — https://aquarium.yasasea.com/spot/u120.html
-- 道の駅みなかみ水紀行館 水産学習館（群馬県）：利根川に生息するイワナ・ヤマメ・マスなどを飼育する淡水魚の水産学習館。川の中から — https://aquarium.yasasea.com/spot/u121.html
-- 多治見市土岐川観察館（岐阜県）：土岐川に生息するオイカワ・カワムツなどの淡水魚や、岐阜県のオオサンショウウオを展 — https://aquarium.yasasea.com/spot/u122.html
-- 沖縄金魚ミュージアム（沖縄県）：沖縄アウトレットモールあしびなー内にある体験型アクアリウム。琉球ガラスや沖縄の伝 — https://aquarium.yasasea.com/spot/u123.html
-- 福井県海浜自然センター（福井県）：若狭湾に面した福井県立の体験学習施設で入館無料。日本海のいきものを展示する大型水 — https://aquarium.yasasea.com/spot/u124.html
-- あづみの学校（国営アルプスあづみの公園 堀金・穂高地区）（長野県）：国営アルプスあづみの公園（堀金・穂高地区）内のテーマ展示館。北アルプスの湧水に泳 — https://aquarium.yasasea.com/spot/u125.html
-- くにみクラゲ公民館（福井県）：福井市の越前海岸沿い、旧国見公民館をリノベーションした小さな水族館。クラゲをはじ — https://aquarium.yasasea.com/spot/u126.html
-- 笠岡市立カブトガニ博物館（岡山県）：世界で唯一カブトガニをテーマにした笠岡市立の博物館。「生きた化石」カブトガニの生 — https://aquarium.yasasea.com/spot/u127.html
-- 千歳さけますの森 さけます情報館（北海道）：水産研究・教育機構が運営する無料の広報展示施設。サケ・マスを見られる巨大水槽やふ — https://aquarium.yasasea.com/spot/u128.html
-- 民芸ミュージアム 匠の館 森の水族館（岐阜県）：岐阜県高山市丹生川町の伝統農家家屋を活用した淡水魚専門の水族館。渓流を再現した水 — https://aquarium.yasasea.com/spot/u129.html
-- ベイサイドアクアリウム（ベイサイドプレイス博多）（福岡県）：博多港のベイサイドプレイス博多C館1階にある無料の大水槽。直径9m・高さ8mの円 — https://aquarium.yasasea.com/spot/u130.html
-- 漢那ダム資料室（沖縄県）：宜野座村の漢那ダム庁舎横に併設された赤瓦屋根の資料室。河口からダム湖上流までを再 — https://aquarium.yasasea.com/spot/u131.html
-- ライカムアクアリウム（イオンモール沖縄ライカム）（沖縄県）：イオンモール沖縄ライカム1階のグランドスクエアにある容量100トン超の無料大水槽 — https://aquarium.yasasea.com/spot/u132.html
-- 京急油壺マリンパーク（閉館）（神奈川県）：神奈川県三浦市で1968年に開業した水族館。回遊水槽やイルカ・アシカのパフォーマ — https://aquarium.yasasea.com/spot/u133.html
-- 丹後魚っ知館（閉館）（京都府）：京都府宮津市の関西電力宮津エネルギー研究所内にあった水族館。1989年開館。丹後 — https://aquarium.yasasea.com/spot/u134.html
-- 東海大学海洋科学博物館（一般公開終了）（静岡県）：静岡市清水区三保にあった「三保の水族館」。東海大学の博物館として、たくさんの種類 — https://aquarium.yasasea.com/spot/u135.html
-- ほたるいかミュージアム（富山県）：富山湾のホタルイカをテーマにした体験型ミュージアム。春（3〜5月）は生きたホタル — https://aquarium.yasasea.com/spot/u136.html
-- 越前がにミュージアム（福井県）：越前がにと越前海岸の海をテーマにした体験学習館。トンネル水槽「海遊歩道」で近海の — https://aquarium.yasasea.com/spot/u137.html
-- 小さなびわ湖水族館（オサカナラボ）（滋賀県）：JR長浜駅直結の小さな淡水水族館。琵琶湖の固有種（イワトコナマズ・ニゴロブナ・ホ — https://aquarium.yasasea.com/spot/u138.html
-- うみしる（静岡県水産技術研究所）（静岡県）：静岡県焼津市の水産技術研究所にある無料の展示室。駿河湾の魚や深海生物を大小7つの — https://aquarium.yasasea.com/spot/u139.html
-- 志摩マリンランド（閉館）（三重県）：三重県志摩市・賢島にあった「マンボウの泳ぐ水族館」。1970年開業。大水槽でマン — https://aquarium.yasasea.com/spot/u140.html
-- 山方淡水魚館（閉館）（茨城県）：茨城県常陸大宮市にあった「日本一小さな水族館」を名乗る淡水魚館。1986年開館。 — https://aquarium.yasasea.com/spot/u141.html
-- マリンピア松島水族館（閉館）（宮城県）：宮城県松島町にあった、1927年開業の歴史ある水族館。ラッコやマンボウ、ペンギン — https://aquarium.yasasea.com/spot/u142.html
-- 犬吠埼マリンパーク（閉館）（千葉県）：千葉県銚子市・犬吠埼の高台にあった水族館。1954年に銚子水族館として開業、19 — https://aquarium.yasasea.com/spot/u143.html
-- 渚の駅たてやま（千葉県）：館山港にある博物館・ミニ水族館・商業施設の複合施設。「海辺の広場」では館山湾の魚 — https://aquarium.yasasea.com/spot/u144.html
-- 小笠原水産センター（東京都）：小笠原諸島・父島の二見港近くにある入館無料の小さな水族館。アオウミガメや小笠原近 — https://aquarium.yasasea.com/spot/u145.html
-- 室戸ドルフィンセンター（高知県）：室戸岬にあるイルカとのふれあい施設。バンドウイルカ3頭・ハナゴンドウ2頭を飼育し — https://aquarium.yasasea.com/spot/u146.html
-- 東京タワー水族館（閉館）（東京都）：東京タワー2階にあった水族館。1978年開業、40年にわたり世界各地の魚約900 — https://aquarium.yasasea.com/spot/u147.html
-- 白池地獄 熱帯魚館（大分県）：別府地獄めぐりの一つ「白池地獄」の敷地内にある熱帯魚館。温泉の地熱を利用してピラ — https://aquarium.yasasea.com/spot/u148.html
-- 天草いるかワールド（閉館）（熊本県）：熊本県天草市本渡町のリゾート施設（現・天草アレグリアガーデンズ）内にあった水族館 — https://aquarium.yasasea.com/spot/u149.html
-- ミュージアムパーク茨城県自然博物館（茨城県）：茨城県坂東市にある自然史博物館。「水の生き物」コーナーでは久慈川水系をモデルに、 — https://aquarium.yasasea.com/spot/u150.html
-- 北九州市ほたる館（福岡県）：北九州市小倉北区にある、ホタルと水辺の生きものを通して水辺環境を学べる施設。日本 — https://aquarium.yasasea.com/spot/u151.html
-- 八王子市北野環境学習センター あったかホール（生きもの展示室）（東京都）：八王子市の環境学習センター「あったかホール」3階にある生きもの展示室。浅川など市 — https://aquarium.yasasea.com/spot/u152.html
-- ららぽーと沼津 深海水槽（静岡県）：ショッピングモール「ららぽーと沼津」1階フードコート横にある、沼津港深海水族館が — https://aquarium.yasasea.com/spot/u153.html
-- 佐世保魚市場（長崎県）：長崎県佐世保市相浦にある卸売魚市場。入口に直径5m・高さ7.5m・水量150tの — https://aquarium.yasasea.com/spot/u154.html
-- 深層水ミュージアム（静岡県）：静岡県焼津市にある無料施設。駿河湾深層水の仕組みを映像やパネルで学べ、タカアシガ — https://aquarium.yasasea.com/spot/u155.html
-- 鯨と海の科学館（岩手県）：岩手県山田町にある鯨と三陸の海がテーマの科学館。全長17.6mのマッコウクジラ実 — https://aquarium.yasasea.com/spot/u156.html
-- 郡山金魚資料館（奈良県）：奈良県大和郡山市の金魚養殖業者「やまと錦魚園」が運営する資料館。日本三大金魚産地 — https://aquarium.yasasea.com/spot/u157.html
-- 西宮市環境学習サポートセンター ミニミニ水族館（兵庫県）：西宮市甲風園の環境学習サポートセンター内にある無料のミニ水族館。武庫川や甲子園浜 — https://aquarium.yasasea.com/spot/u158.html
-- 桐生が岡動物園水族館（群馬県）：群馬県桐生市の桐生が岡公園内、入園無料の市立動物園に併設された水族館。地方の小規 — https://aquarium.yasasea.com/spot/u159.html
-- 瑞穂ハンザケ自然館（島根県）：島根県邑南町（旧瑞穂町）にあるオオサンショウウオ（ハンザケ）専門の自然館。国の特 — https://aquarium.yasasea.com/spot/u160.html
-- 佐賀県立宇宙科学館《ゆめぎんが》（佐賀県）：佐賀県武雄市の総合科学博物館。「ゆめぎんがアクアリウム」で有明海の干潟水槽など佐 — https://aquarium.yasasea.com/spot/u161.html
-- 気仙沼シャークミュージアム（宮城県）：サメの津波体験シアターやサメの実物大模型で知られる、日本唯一のサメ専門博物館。気 — https://aquarium.yasasea.com/spot/u162.html
-- 世界一ちっちゃな水族館（銚子海洋研究所）（千葉県）：銚子の海で採れた約30種を展示する19坪の小さな水族館。イルカウォッチングの銚子 — https://aquarium.yasasea.com/spot/u163.html
-- ミニ水族館RyuLabo（愛知県）：岡崎市大西町の住宅地にある無人運営のミニ水族館。採集と魚市場の協力で集めた海の生 — https://aquarium.yasasea.com/spot/u164.html
-- 森と水の源流館（奈良県）：吉野川・紀の川の源流、奈良県川上村にある源流の自然を学ぶミュージアム。源流の森と — https://aquarium.yasasea.com/spot/u165.html
+- 鳥羽湾めぐりとイルカ島（三重県）：イルカ、アシカ、カワウソ — https://aquarium.yasasea.com/spot/u064.html
+- 紀宝町ウミガメ公園（三重県）：ウミガメ — https://aquarium.yasasea.com/spot/u065.html
+- 赤目滝水族館（三重県）：オオサンショウウオ — https://aquarium.yasasea.com/spot/u066.html
+- 高槻市立自然博物館 あくあぴあ芥川（大阪府）：芥川の生きものに会える無料の自然博物館 — https://aquarium.yasasea.com/spot/u067.html
+- 奈良金魚ミュージアム（奈良県）：金魚 — https://aquarium.yasasea.com/spot/u068.html
+- 和歌山県立自然博物館（和歌山県）：和歌山の海の大水槽がある博物館 — https://aquarium.yasasea.com/spot/u069.html
+- 串本海中公園（和歌山県）：ウミガメ、サンゴ — https://aquarium.yasasea.com/spot/u070.html
+- 太地町立くじらの博物館（和歌山県）：クジラ、マダライルカ、バンドウイルカ — https://aquarium.yasasea.com/spot/u071.html
+- 京都大学白浜水族館（和歌山県）：大学研究所の水族館！白浜の海の生きもの専門 — https://aquarium.yasasea.com/spot/u072.html
+- すさみ町立エビとカニの水族館（和歌山県）：イセエビ、ヤドカリ — https://aquarium.yasasea.com/spot/u073.html
+- 城崎マリンワールド（兵庫県）：イルカ、アシカ、ペンギン — https://aquarium.yasasea.com/spot/u074.html
+- みなとやま水族館（兵庫県）：カワウソ — https://aquarium.yasasea.com/spot/u075.html
+- 淡路じゃのひれドルフィンファーム（兵庫県）：イルカ — https://aquarium.yasasea.com/spot/u076.html
+- とっとり賀露かにっこ館（鳥取県）：カニ — https://aquarium.yasasea.com/spot/u077.html
+- 島根県立しまね海洋館アクアス（島根県）：シロイルカ、ペンギン、アシカ — https://aquarium.yasasea.com/spot/u078.html
+- 渋川マリン水族館（岡山県）：ゴマフアザラシ、ウミガメ — https://aquarium.yasasea.com/spot/u079.html
+- 宮島水族館 みやじマリン（広島県）：アシカ、コツメカワウソ — https://aquarium.yasasea.com/spot/u080.html
+- 福山大学マリンバイオセンター水族館（広島県）：マダイ、コブダイ、タツノオトシゴ — https://aquarium.yasasea.com/spot/u081.html
+- なぎさ水族館（山口県）：周防大島の小さな水族館。日本最大級のニホンアワサンゴ — https://aquarium.yasasea.com/spot/u082.html
+- 日和佐うみがめ博物館カレッタ（徳島県）：ウミガメ — https://aquarium.yasasea.com/spot/u083.html
+- モラスコむぎ（徳島県）：漁師さんの水族館＋貝の資料館 — https://aquarium.yasasea.com/spot/u084.html
+- 海洋自然博物館マリンジャム（徳島県）：クマノミ — https://aquarium.yasasea.com/spot/u085.html
+- 新屋島水族館（香川県）：イルカ、ペンギン、コツメカワウソ — https://aquarium.yasasea.com/spot/u086.html
+- 日本ドルフィンセンター（香川県）：イルカ — https://aquarium.yasasea.com/spot/u087.html
+- 虹の森公園おさかな館（愛媛県）：四万十川の生きものとペンギンがいる道の駅水族館 — https://aquarium.yasasea.com/spot/u088.html
+- ドルフィンファームしまなみ（愛媛県）：イルカ — https://aquarium.yasasea.com/spot/u089.html
+- 桂浜水族館（高知県）：カリフォルニアアシカ、フンボルトペンギン、カワウソ — https://aquarium.yasasea.com/spot/u090.html
+- 四万十川学遊館あきついお（高知県）：アカメ、ピラルクー — https://aquarium.yasasea.com/spot/u091.html
+- 足摺海洋館 SATOUMI（高知県）：マンボウ、アオウミガメ、ウミウシ — https://aquarium.yasasea.com/spot/u092.html
+- むろと廃校水族館（高知県）：ウミガメ、ブリ — https://aquarium.yasasea.com/spot/u093.html
+- 筑後川防災施設くるめウス（福岡県）：筑後川の魚たちに会える無料施設 — https://aquarium.yasasea.com/spot/u094.html
+- やながわ有明海水族館（福岡県）：ムツゴロウ、ワラスボ、トビハゼ — https://aquarium.yasasea.com/spot/u095.html
+- 鹿島市干潟交流館なな海（佐賀県）：有明海の干潟の生きもの＋ガタリンピックの聖地 — https://aquarium.yasasea.com/spot/u096.html
+- 壱岐イルカパーク＆リゾート（長崎県）：イルカ — https://aquarium.yasasea.com/spot/u097.html
+- うみたま体験パーク つくみイルカ島（大分県）：イルカ、ペンギン — https://aquarium.yasasea.com/spot/u098.html
+- 番匠おさかな館（大分県）：オオウナギ、アカメ — https://aquarium.yasasea.com/spot/u099.html
+- わくわく海中水族館シードーナツ（熊本県）：イルカ — https://aquarium.yasasea.com/spot/u100.html
+- 高千穂峡淡水魚水族館（宮崎県）：ヤマメ、オヤニラミ、アカメ — https://aquarium.yasasea.com/spot/u101.html
+- すみえファミリー水族館（宮崎県）：延岡・須美江海水浴場そばのちいさな水族館 — https://aquarium.yasasea.com/spot/u102.html
+- 出の山淡水魚水族館（宮崎県）：チョウザメ、オオサンショウウオ、ピラルクー — https://aquarium.yasasea.com/spot/u103.html
+- 大淀川学習館（宮崎県）：大淀川の自然を学べる無料施設 — https://aquarium.yasasea.com/spot/u104.html
+- 志布志湾大黒イルカランド（宮崎県）：イルカ — https://aquarium.yasasea.com/spot/u105.html
+- 奄美海洋展示館（鹿児島県）：アオウミガメ、ウツボ — https://aquarium.yasasea.com/spot/u106.html
+- 黒島研究所（沖縄県）：アオウミガメ、タイマイ — https://aquarium.yasasea.com/spot/u107.html
+- DMMかりゆし水族館（沖縄県）：コツメカワウソ、ペンギン、マイクロブタ — https://aquarium.yasasea.com/spot/u108.html
+- きんたい廃校博物館（きんぱく）（大阪府）：ニッポンバラタナゴ — https://aquarium.yasasea.com/spot/u109.html
+- アクア東条（兵庫県）：ウーパールーパー — https://aquarium.yasasea.com/spot/u110.html
+- 市場水族館（新屋島水族館 仮設）（香川県）：フンボルトペンギン、コツメカワウソ、カクレクマノミ — https://aquarium.yasasea.com/spot/u111.html
+- 玄海海中展望塔（佐賀県）：日本海で唯一の海中展望塔！波戸岬から86mの桟橋を渡ると、水深7mの窓に天然の魚 — https://aquarium.yasasea.com/spot/u112.html
+- 伊万里湾カブトガニの館（佐賀県）：カブトガニ — https://aquarium.yasasea.com/spot/u113.html
+- 足摺海底館（高知県）：竜串の見残し湾に立つ海中展望塔。1972年開館、水深7mの丸窓から天然のサンゴや — https://aquarium.yasasea.com/spot/u114.html
+- ブセナ海中公園 海中展望塔（沖縄県）：沖縄本島唯一の海中展望塔！服のまま沖縄の海の中へ。クジラ型グラスボートとのセット — https://aquarium.yasasea.com/spot/u115.html
+- かつうら海中公園 海中展望塔（千葉県）：沖合60mの海上に立つ関東の海中展望塔。寒流と暖流が出会う海で、年間約90種の生 — https://aquarium.yasasea.com/spot/u116.html
+- 白浜海中展望塔（コーラルプリンセス）（和歌山県）：ホテルシーモア沖合100mに立つ全天候型の海中展望塔。360度・12ヶ所の丸窓か — https://aquarium.yasasea.com/spot/u117.html
+- 海とくらしの史料館（鳥取県）：水がないけど、まるでどこよりも豪華な水族館、少しだけ干物の匂いがす…！？国内最大 — https://aquarium.yasasea.com/spot/u118.html
+- 世界のメダカ館（東山動植物園）（愛知県）：アジア各地に生息するメダカ約28種を展示する、世界でも珍しいメダカ専門館 — https://aquarium.yasasea.com/spot/u119.html
+- 道の駅みなかみ水紀行館 水産学習館（群馬県）：利根川に生息するイワナ・ヤマメ・マスなどを飼育する淡水魚の水産学習館。川の中から — https://aquarium.yasasea.com/spot/u120.html
+- 多治見市土岐川観察館（岐阜県）：土岐川に生息するオイカワ・カワムツなどの淡水魚や、岐阜県のオオサンショウウオを展 — https://aquarium.yasasea.com/spot/u121.html
+- 沖縄金魚ミュージアム（沖縄県）：沖縄アウトレットモールあしびなー内にある体験型アクアリウム。琉球ガラスや沖縄の伝 — https://aquarium.yasasea.com/spot/u122.html
+- 福井県海浜自然センター（福井県）：若狭湾に面した福井県立の体験学習施設で入館無料。日本海のいきものを展示する大型水 — https://aquarium.yasasea.com/spot/u123.html
+- あづみの学校（国営アルプスあづみの公園 堀金・穂高地区）（長野県）：国営アルプスあづみの公園（堀金・穂高地区）内のテーマ展示館。北アルプスの湧水に泳 — https://aquarium.yasasea.com/spot/u124.html
+- くにみクラゲ公民館（福井県）：福井市の越前海岸沿い、旧国見公民館をリノベーションした小さな水族館。クラゲをはじ — https://aquarium.yasasea.com/spot/u125.html
+- 笠岡市立カブトガニ博物館（岡山県）：世界で唯一カブトガニをテーマにした笠岡市立の博物館。「生きた化石」カブトガニの生 — https://aquarium.yasasea.com/spot/u126.html
+- 千歳さけますの森 さけます情報館（北海道）：水産研究・教育機構が運営する無料の広報展示施設。サケ・マスを見られる巨大水槽やふ — https://aquarium.yasasea.com/spot/u127.html
+- 民芸ミュージアム 匠の館 森の水族館（岐阜県）：岐阜県高山市丹生川町の伝統農家家屋を活用した淡水魚専門の水族館。渓流を再現した水 — https://aquarium.yasasea.com/spot/u128.html
+- ベイサイドアクアリウム（ベイサイドプレイス博多）（福岡県）：博多港のベイサイドプレイス博多C館1階にある無料の大水槽。直径9m・高さ8mの円 — https://aquarium.yasasea.com/spot/u129.html
+- 漢那ダム資料室（沖縄県）：宜野座村の漢那ダム庁舎横に併設された赤瓦屋根の資料室。河口からダム湖上流までを再 — https://aquarium.yasasea.com/spot/u130.html
+- ライカムアクアリウム（イオンモール沖縄ライカム）（沖縄県）：イオンモール沖縄ライカム1階のグランドスクエアにある容量100トン超の無料大水槽 — https://aquarium.yasasea.com/spot/u131.html
+- 京急油壺マリンパーク（閉館）（神奈川県）：神奈川県三浦市で1968年に開業した水族館。回遊水槽やイルカ・アシカのパフォーマ — https://aquarium.yasasea.com/spot/u132.html
+- 丹後魚っ知館（閉館）（京都府）：京都府宮津市の関西電力宮津エネルギー研究所内にあった水族館。1989年開館。丹後 — https://aquarium.yasasea.com/spot/u133.html
+- 東海大学海洋科学博物館（一般公開終了）（静岡県）：静岡市清水区三保にあった「三保の水族館」。東海大学の博物館として、たくさんの種類 — https://aquarium.yasasea.com/spot/u134.html
+- ほたるいかミュージアム（富山県）：富山湾のホタルイカをテーマにした体験型ミュージアム。春（3〜5月）は生きたホタル — https://aquarium.yasasea.com/spot/u135.html
+- 越前がにミュージアム（福井県）：越前がにと越前海岸の海をテーマにした体験学習館。トンネル水槽「海遊歩道」で近海の — https://aquarium.yasasea.com/spot/u136.html
+- 小さなびわ湖水族館（オサカナラボ）（滋賀県）：JR長浜駅直結の小さな淡水水族館。琵琶湖の固有種（イワトコナマズ・ニゴロブナ・ホ — https://aquarium.yasasea.com/spot/u137.html
+- うみしる（静岡県水産技術研究所）（静岡県）：静岡県焼津市の水産技術研究所にある無料の展示室。駿河湾の魚や深海生物を大小7つの — https://aquarium.yasasea.com/spot/u138.html
+- 志摩マリンランド（閉館）（三重県）：三重県志摩市・賢島にあった「マンボウの泳ぐ水族館」。1970年開業。大水槽でマン — https://aquarium.yasasea.com/spot/u139.html
+- 山方淡水魚館（閉館）（茨城県）：茨城県常陸大宮市にあった「日本一小さな水族館」を名乗る淡水魚館。1986年開館。 — https://aquarium.yasasea.com/spot/u140.html
+- マリンピア松島水族館（閉館）（宮城県）：宮城県松島町にあった、1927年開業の歴史ある水族館。ラッコやマンボウ、ペンギン — https://aquarium.yasasea.com/spot/u141.html
+- 犬吠埼マリンパーク（閉館）（千葉県）：千葉県銚子市・犬吠埼の高台にあった水族館。1954年に銚子水族館として開業、19 — https://aquarium.yasasea.com/spot/u142.html
+- 渚の駅たてやま（千葉県）：館山港にある博物館・ミニ水族館・商業施設の複合施設。「海辺の広場」では館山湾の魚 — https://aquarium.yasasea.com/spot/u143.html
+- 小笠原水産センター（東京都）：小笠原諸島・父島の二見港近くにある入館無料の小さな水族館。アオウミガメや小笠原近 — https://aquarium.yasasea.com/spot/u144.html
+- 室戸ドルフィンセンター（高知県）：室戸岬にあるイルカとのふれあい施設。バンドウイルカ3頭・ハナゴンドウ2頭を飼育し — https://aquarium.yasasea.com/spot/u145.html
+- 東京タワー水族館（閉館）（東京都）：東京タワー2階にあった水族館。1978年開業、40年にわたり世界各地の魚約900 — https://aquarium.yasasea.com/spot/u146.html
+- 白池地獄 熱帯魚館（大分県）：別府地獄めぐりの一つ「白池地獄」の敷地内にある熱帯魚館。温泉の地熱を利用してピラ — https://aquarium.yasasea.com/spot/u147.html
+- 天草いるかワールド（閉館）（熊本県）：熊本県天草市本渡町のリゾート施設（現・天草アレグリアガーデンズ）内にあった水族館 — https://aquarium.yasasea.com/spot/u148.html
+- ミュージアムパーク茨城県自然博物館（茨城県）：茨城県坂東市にある自然史博物館。「水の生き物」コーナーでは久慈川水系をモデルに、 — https://aquarium.yasasea.com/spot/u149.html
+- 北九州市ほたる館（福岡県）：北九州市小倉北区にある、ホタルと水辺の生きものを通して水辺環境を学べる施設。日本 — https://aquarium.yasasea.com/spot/u150.html
+- 八王子市北野環境学習センター あったかホール（生きもの展示室）（東京都）：八王子市の環境学習センター「あったかホール」3階にある生きもの展示室。浅川など市 — https://aquarium.yasasea.com/spot/u151.html
+- ららぽーと沼津 深海水槽（静岡県）：ショッピングモール「ららぽーと沼津」1階フードコート横にある、沼津港深海水族館が — https://aquarium.yasasea.com/spot/u152.html
+- 佐世保魚市場（長崎県）：長崎県佐世保市相浦にある卸売魚市場。入口に直径5m・高さ7.5m・水量150tの — https://aquarium.yasasea.com/spot/u153.html
+- 深層水ミュージアム（静岡県）：静岡県焼津市にある無料施設。駿河湾深層水の仕組みを映像やパネルで学べ、タカアシガ — https://aquarium.yasasea.com/spot/u154.html
+- 鯨と海の科学館（岩手県）：岩手県山田町にある鯨と三陸の海がテーマの科学館。全長17.6mのマッコウクジラ実 — https://aquarium.yasasea.com/spot/u155.html
+- 郡山金魚資料館（奈良県）：奈良県大和郡山市の金魚養殖業者「やまと錦魚園」が運営する資料館。日本三大金魚産地 — https://aquarium.yasasea.com/spot/u156.html
+- 西宮市環境学習サポートセンター ミニミニ水族館（兵庫県）：西宮市甲風園の環境学習サポートセンター内にある無料のミニ水族館。武庫川や甲子園浜 — https://aquarium.yasasea.com/spot/u157.html
+- 桐生が岡動物園水族館（群馬県）：群馬県桐生市の桐生が岡公園内、入園無料の市立動物園に併設された水族館。地方の小規 — https://aquarium.yasasea.com/spot/u158.html
+- 瑞穂ハンザケ自然館（島根県）：島根県邑南町（旧瑞穂町）にあるオオサンショウウオ（ハンザケ）専門の自然館。国の特 — https://aquarium.yasasea.com/spot/u159.html
+- 佐賀県立宇宙科学館《ゆめぎんが》（佐賀県）：佐賀県武雄市の総合科学博物館。「ゆめぎんがアクアリウム」で有明海の干潟水槽など佐 — https://aquarium.yasasea.com/spot/u160.html
+- 気仙沼シャークミュージアム（宮城県）：サメの津波体験シアターやサメの実物大模型で知られる、日本唯一のサメ専門博物館。気 — https://aquarium.yasasea.com/spot/u161.html
+- 世界一ちっちゃな水族館（銚子海洋研究所）（千葉県）：銚子の海で採れた約30種を展示する19坪の小さな水族館。イルカウォッチングの銚子 — https://aquarium.yasasea.com/spot/u162.html
+- ミニ水族館RyuLabo（愛知県）：岡崎市大西町の住宅地にある無人運営のミニ水族館。採集と魚市場の協力で集めた海の生 — https://aquarium.yasasea.com/spot/u163.html
+- 森と水の源流館（奈良県）：吉野川・紀の川の源流、奈良県川上村にある源流の自然を学ぶミュージアム。源流の森と — https://aquarium.yasasea.com/spot/u164.html

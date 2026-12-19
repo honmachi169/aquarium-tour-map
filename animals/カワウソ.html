@@ -47,7 +47,7 @@ h1 { color:var(--sea-deep); font-size:1.4rem; margin:6px 0 4px; }
   <p class="lead">カワウソに会える水族館は日本に3館。さかなのおにいさん かわちゃんが実際に訪れて紹介します。気になる水族館をタップすると詳しい情報が見られるよ。</p>
   <div id="map"></div>
   
-  <div class="grid"><a class="card" href="https://aquarium.yasasea.com/spot/u065.html"><img src="https://aquarium.yasasea.com/assets/kawachan_web.png" loading="lazy" alt="鳥羽湾めぐりとイルカ島"><div class="body"><div class="pref">三重県</div><div class="name">鳥羽湾めぐりとイルカ島</div><div class="cmt">遊覧船で渡る島でイルカ・アシカショー</div></div></a><a class="card" href="https://aquarium.yasasea.com/spot/u076.html"><img src="https://aquarium.yasasea.com/assets/photo_minatoyama.jpg" loading="lazy" alt="みなとやま水族館"><div class="body"><div class="pref">兵庫県</div><div class="name">みなとやま水族館</div><div class="cmt">廃校になった小学校が水族館に！</div></div></a><a class="card" href="https://aquarium.yasasea.com/spot/u091.html"><img src="https://aquarium.yasasea.com/assets/kawachan_web.png" loading="lazy" alt="桂浜水族館"><div class="body"><div class="pref">高知県</div><div class="name">桂浜水族館</div><div class="cmt">SNSで大人気！「ハマスイ」の愛称で愛される老舗</div></div></a></div>
+  <div class="grid"><a class="card" href="https://aquarium.yasasea.com/spot/u064.html"><img src="https://aquarium.yasasea.com/assets/kawachan_web.png" loading="lazy" alt="鳥羽湾めぐりとイルカ島"><div class="body"><div class="pref">三重県</div><div class="name">鳥羽湾めぐりとイルカ島</div><div class="cmt">遊覧船で渡る島でイルカ・アシカショー</div></div></a><a class="card" href="https://aquarium.yasasea.com/spot/u075.html"><img src="https://aquarium.yasasea.com/assets/photo_minatoyama.jpg" loading="lazy" alt="みなとやま水族館"><div class="body"><div class="pref">兵庫県</div><div class="name">みなとやま水族館</div><div class="cmt">廃校になった小学校が水族館に！</div></div></a><a class="card" href="https://aquarium.yasasea.com/spot/u090.html"><img src="https://aquarium.yasasea.com/assets/kawachan_web.png" loading="lazy" alt="桂浜水族館"><div class="body"><div class="pref">高知県</div><div class="name">桂浜水族館</div><div class="cmt">SNSで大人気！「ハマスイ」の愛称で愛される老舗</div></div></a></div>
   <p class="list-note">※2026年12月時点の情報です。出典：全国水族館ツアーMAP（さかなのおにいさん かわちゃん）</p>
   <a class="back" href="https://aquarium.yasasea.com/">← MAPにもどる</a>
   <p class="attr-footer">🐟 出典：全国水族館ツアーMAP（さかなのおにいさん かわちゃん） / https://aquarium.yasasea.com<br>運営：<a href="https://aquarium.yasasea.com/about.html#company">株式会社やさしいうみ</a>　<a href="https://aquarium.yasasea.com/about.html#work">💼 お仕事のご依頼</a>　<a href="https://aquarium.yasasea.com/posts.html#iken">📮 ご意見箱</a>　<a href="https://aquarium.yasasea.com/about.html#privacy">プライバシーポリシー</a></p>
@@ -56,7 +56,7 @@ h1 { color:var(--sea-deep); font-size:1.4rem; margin:6px 0 4px; }
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <script>
-const pts = [[34.4851,136.8402,"鳥羽湾めぐりとイルカ島","https://aquarium.yasasea.com/spot/u065.html"],[34.669,135.17,"みなとやま水族館","https://aquarium.yasasea.com/spot/u076.html"],[33.497,133.575,"桂浜水族館","https://aquarium.yasasea.com/spot/u091.html"]];
+const pts = [[34.4851,136.8402,"鳥羽湾めぐりとイルカ島","https://aquarium.yasasea.com/spot/u064.html"],[34.669,135.17,"みなとやま水族館","https://aquarium.yasasea.com/spot/u075.html"],[33.497,133.575,"桂浜水族館","https://aquarium.yasasea.com/spot/u090.html"]];
 const map = L.map('map');
 L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom:18, attribution:'&copy; OpenStreetMap' }).addTo(map);
 const group = L.featureGroup(pts.map(p => L.marker([p[0],p[1]]).bindPopup('<a href="'+p[3]+'">'+p[2]+'</a>')));
