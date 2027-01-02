@@ -56,7 +56,7 @@ h1 { color:var(--sea-deep); font-size:1.4rem; margin:6px 0 4px; }
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <script>
-const pts = [[44.339,143.372,"氷海展望塔オホーツクタワー","https://aquarium.yasasea.com/spot/u028.html"],[33.492,135.728,"串本海中公園","https://aquarium.yasasea.com/spot/u070.html"],[33.556,129.846,"玄海海中展望塔","https://aquarium.yasasea.com/spot/u112.html"],[32.786,132.86,"足摺海底館","https://aquarium.yasasea.com/spot/u114.html"],[26.5398,127.9359,"ブセナ海中公園 海中展望塔","https://aquarium.yasasea.com/spot/u115.html"],[35.1341,140.284,"かつうら海中公園 海中展望塔","https://aquarium.yasasea.com/spot/u116.html"],[33.6761,135.3358,"白浜海中展望塔（コーラルプリンセス）","https://aquarium.yasasea.com/spot/u117.html"]];
+const pts = [[44.3368,143.3808,"氷海展望塔オホーツクタワー","https://aquarium.yasasea.com/spot/u028.html"],[33.48082,135.74506,"串本海中公園","https://aquarium.yasasea.com/spot/u070.html"],[33.55595,129.8523,"玄海海中展望塔","https://aquarium.yasasea.com/spot/u112.html"],[32.786,132.86,"足摺海底館","https://aquarium.yasasea.com/spot/u114.html"],[26.5424,127.9303,"ブセナ海中公園 海中展望塔","https://aquarium.yasasea.com/spot/u115.html"],[35.1327,140.28361,"かつうら海中公園 海中展望塔","https://aquarium.yasasea.com/spot/u116.html"],[33.6761,135.3358,"白浜海中展望塔（コーラルプリンセス）","https://aquarium.yasasea.com/spot/u117.html"]];
 const map = L.map('map');
 L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom:18, attribution:'&copy; OpenStreetMap' }).addTo(map);
 const group = L.featureGroup(pts.map(p => L.marker([p[0],p[1]]).bindPopup('<a href="'+p[3]+'">'+p[2]+'</a>')));

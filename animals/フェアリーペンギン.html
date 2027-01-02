@@ -56,7 +56,7 @@ h1 { color:var(--sea-deep); font-size:1.4rem; margin:6px 0 4px; }
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <script>
-const pts = [[35.6399,139.8629,"葛西臨海水族園","https://aquarium.yasasea.com/spot/018.html"],[32.7552,129.9435,"長崎ペンギン水族館","https://aquarium.yasasea.com/spot/024.html"],[43.061,141.356,"AOAO SAPPORO","https://aquarium.yasasea.com/spot/037.html"]];
+const pts = [[35.64078,139.86195,"葛西臨海水族園","https://aquarium.yasasea.com/spot/018.html"],[32.75818,129.94676,"長崎ペンギン水族館","https://aquarium.yasasea.com/spot/024.html"],[43.0578,141.3536,"AOAO SAPPORO","https://aquarium.yasasea.com/spot/037.html"]];
 const map = L.map('map');
 L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom:18, attribution:'&copy; OpenStreetMap' }).addTo(map);
 const group = L.featureGroup(pts.map(p => L.marker([p[0],p[1]]).bindPopup('<a href="'+p[3]+'">'+p[2]+'</a>')));

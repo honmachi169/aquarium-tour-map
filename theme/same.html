@@ -56,7 +56,7 @@ h1 { color:var(--sea-deep); font-size:1.4rem; margin:6px 0 4px; }
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <script>
-const pts = [[36.3225,140.5883,"アクアワールド茨城県大洗水族館","https://aquarium.yasasea.com/spot/004.html"],[34.6545,135.429,"海遊館","https://aquarium.yasasea.com/spot/006.html"],[26.694,127.8779,"沖縄美ら海水族館","https://aquarium.yasasea.com/spot/007.html"],[33.6631,130.3512,"マリンワールド海の中道","https://aquarium.yasasea.com/spot/013.html"],[35.6399,139.8629,"葛西臨海水族園","https://aquarium.yasasea.com/spot/018.html"],[31.5993,130.5636,"いおワールドかごしま水族館","https://aquarium.yasasea.com/spot/020.html"],[35.0506,136.8437,"名古屋シーライフ水族館","https://aquarium.yasasea.com/spot/048.html"],[33.492,135.728,"串本海中公園","https://aquarium.yasasea.com/spot/u070.html"]];
+const pts = [[36.33342,140.59392,"アクアワールド茨城県大洗水族館","https://aquarium.yasasea.com/spot/004.html"],[34.6545,135.429,"海遊館","https://aquarium.yasasea.com/spot/006.html"],[26.694,127.8779,"沖縄美ら海水族館","https://aquarium.yasasea.com/spot/007.html"],[33.66111,130.36347,"マリンワールド海の中道","https://aquarium.yasasea.com/spot/013.html"],[35.64078,139.86195,"葛西臨海水族園","https://aquarium.yasasea.com/spot/018.html"],[31.596,130.56449,"いおワールドかごしま水族館","https://aquarium.yasasea.com/spot/020.html"],[35.0502,136.8462,"名古屋シーライフ水族館","https://aquarium.yasasea.com/spot/048.html"],[33.48082,135.74506,"串本海中公園","https://aquarium.yasasea.com/spot/u070.html"]];
 const map = L.map('map');
 L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom:18, attribution:'&copy; OpenStreetMap' }).addTo(map);
 const group = L.featureGroup(pts.map(p => L.marker([p[0],p[1]]).bindPopup('<a href="'+p[3]+'">'+p[2]+'</a>')));
